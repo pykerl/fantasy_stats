@@ -3,223 +3,223 @@
   "season": 2026,
   "league": "Philly_VZW",
   "is_demo": false,
-  "generated_at": "2026-12-02T11:38:23+00:00",
+  "generated_at": "2026-12-08T23:57:11+00:00",
   "source_status": {
     "sleeper": "431 projections",
     "espn": "381 projections",
     "fantasypros": "returned no usable projections",
     "cbs": "386 projections",
-    "vegas": "356 projections"
+    "vegas": "unavailable \u2014 no games found in week 13's date window (the events endpoint returned 31 events across the season)"
   },
   "schedule_known": false,
   "power_rankings": [
     {
       "rank": 1,
-      "team": "The Fangfather",
+      "team": "Deck s Destroyers",
       "record": "0-0",
-      "projected": 91.91,
-      "median": 91.8,
-      "q1_p25": 80.9,
-      "q3_p75": 102.9,
-      "floor_p10": 70.9,
-      "ceiling_p90": 113.0,
-      "swing_p10_p90": 42.1,
-      "sigma": 16.42
+      "projected": 93.55,
+      "median": 93.3,
+      "q1_p25": 82.1,
+      "q3_p75": 104.7,
+      "floor_p10": 72.2,
+      "ceiling_p90": 115.2,
+      "swing_p10_p90": 43.0,
+      "sigma": 16.77
     },
     {
       "rank": 2,
-      "team": "Deck s Destroyers",
+      "team": "The Fangfather",
       "record": "0-0",
-      "projected": 91.52,
-      "median": 91.4,
-      "q1_p25": 80.4,
-      "q3_p75": 102.5,
-      "floor_p10": 70.6,
-      "ceiling_p90": 112.6,
-      "swing_p10_p90": 42.0,
-      "sigma": 16.42
+      "projected": 93.38,
+      "median": 93.1,
+      "q1_p25": 82.2,
+      "q3_p75": 104.3,
+      "floor_p10": 72.2,
+      "ceiling_p90": 115.2,
+      "swing_p10_p90": 43.0,
+      "sigma": 16.68
     },
     {
       "rank": 3,
       "team": "Eagles2",
       "record": "0-0",
-      "projected": 89.21,
-      "median": 89.2,
-      "q1_p25": 77.6,
-      "q3_p75": 100.5,
-      "floor_p10": 67.3,
-      "ceiling_p90": 111.1,
-      "swing_p10_p90": 43.8,
-      "sigma": 16.96
+      "projected": 90.56,
+      "median": 90.7,
+      "q1_p25": 78.5,
+      "q3_p75": 102.2,
+      "floor_p10": 68.1,
+      "ceiling_p90": 112.8,
+      "swing_p10_p90": 44.7,
+      "sigma": 17.36
     },
     {
       "rank": 4,
-      "team": "Nitya's Definitive Team",
+      "team": "Parita's Pleasant Team",
       "record": "0-0",
-      "projected": 87.72,
-      "median": 87.7,
-      "q1_p25": 77.2,
-      "q3_p75": 98.2,
-      "floor_p10": 67.7,
-      "ceiling_p90": 107.6,
-      "swing_p10_p90": 39.9,
-      "sigma": 15.54
+      "projected": 89.27,
+      "median": 89.1,
+      "q1_p25": 77.5,
+      "q3_p75": 101.2,
+      "floor_p10": 67.1,
+      "ceiling_p90": 111.4,
+      "swing_p10_p90": 44.3,
+      "sigma": 17.32
     },
     {
       "rank": 5,
       "team": "The Chickens",
       "record": "0-0",
-      "projected": 87.3,
-      "median": 87.4,
-      "q1_p25": 77.2,
-      "q3_p75": 97.2,
-      "floor_p10": 68.1,
-      "ceiling_p90": 106.5,
-      "swing_p10_p90": 38.4,
-      "sigma": 14.91
+      "projected": 88.89,
+      "median": 88.8,
+      "q1_p25": 78.5,
+      "q3_p75": 99.1,
+      "floor_p10": 69.3,
+      "ceiling_p90": 108.7,
+      "swing_p10_p90": 39.4,
+      "sigma": 15.28
     },
     {
       "rank": 6,
-      "team": "Hickey's Brawlers",
+      "team": "Nitya's Definitive Team",
       "record": "0-0",
-      "projected": 87.11,
-      "median": 87.0,
-      "q1_p25": 76.6,
-      "q3_p75": 97.5,
-      "floor_p10": 67.6,
-      "ceiling_p90": 106.6,
-      "swing_p10_p90": 39.0,
-      "sigma": 15.25
+      "projected": 87.77,
+      "median": 87.9,
+      "q1_p25": 77.3,
+      "q3_p75": 98.1,
+      "floor_p10": 67.5,
+      "ceiling_p90": 107.6,
+      "swing_p10_p90": 40.1,
+      "sigma": 15.56
     },
     {
       "rank": 7,
-      "team": "Parita's Pleasant Team",
+      "team": "Michael\u2019s Blitz",
       "record": "0-0",
-      "projected": 86.53,
-      "median": 86.3,
-      "q1_p25": 75.1,
-      "q3_p75": 98.1,
-      "floor_p10": 64.9,
-      "ceiling_p90": 108.0,
-      "swing_p10_p90": 43.1,
-      "sigma": 16.91
+      "projected": 84.83,
+      "median": 84.6,
+      "q1_p25": 74.8,
+      "q3_p75": 94.5,
+      "floor_p10": 65.9,
+      "ceiling_p90": 103.9,
+      "swing_p10_p90": 38.0,
+      "sigma": 14.72
     },
     {
       "rank": 8,
-      "team": "Michael\u2019s Blitz",
+      "team": "Man Coverage Brandon",
       "record": "0-0",
-      "projected": 85.51,
-      "median": 85.3,
-      "q1_p25": 75.6,
-      "q3_p75": 95.2,
-      "floor_p10": 66.8,
-      "ceiling_p90": 104.6,
-      "swing_p10_p90": 37.8,
-      "sigma": 14.71
+      "projected": 84.83,
+      "median": 84.8,
+      "q1_p25": 75.0,
+      "q3_p75": 94.5,
+      "floor_p10": 66.1,
+      "ceiling_p90": 103.3,
+      "swing_p10_p90": 37.2,
+      "sigma": 14.45
     },
     {
       "rank": 9,
       "team": "jeffin's Unrivaled Team",
       "record": "0-0",
-      "projected": 83.47,
-      "median": 83.4,
-      "q1_p25": 73.6,
-      "q3_p75": 93.2,
-      "floor_p10": 65.0,
-      "ceiling_p90": 102.2,
-      "swing_p10_p90": 37.2,
-      "sigma": 14.6
+      "projected": 83.8,
+      "median": 83.7,
+      "q1_p25": 73.8,
+      "q3_p75": 93.6,
+      "floor_p10": 65.2,
+      "ceiling_p90": 102.7,
+      "swing_p10_p90": 37.5,
+      "sigma": 14.7
     },
     {
       "rank": 10,
-      "team": "Man Coverage Brandon",
+      "team": "Scott's Stars",
       "record": "0-0",
-      "projected": 83.17,
-      "median": 83.2,
-      "q1_p25": 73.5,
-      "q3_p75": 93.0,
-      "floor_p10": 65.0,
-      "ceiling_p90": 101.3,
-      "swing_p10_p90": 36.3,
-      "sigma": 14.22
+      "projected": 80.01,
+      "median": 79.9,
+      "q1_p25": 70.1,
+      "q3_p75": 89.6,
+      "floor_p10": 61.8,
+      "ceiling_p90": 98.5,
+      "swing_p10_p90": 36.7,
+      "sigma": 14.3
     },
     {
       "rank": 11,
-      "team": "Scott's Stars",
+      "team": "Pending Update",
       "record": "0-0",
-      "projected": 78.04,
-      "median": 77.9,
-      "q1_p25": 68.4,
-      "q3_p75": 87.5,
-      "floor_p10": 60.2,
-      "ceiling_p90": 96.2,
-      "swing_p10_p90": 36.0,
-      "sigma": 14.05
+      "projected": 78.96,
+      "median": 78.6,
+      "q1_p25": 69.0,
+      "q3_p75": 88.6,
+      "floor_p10": 61.0,
+      "ceiling_p90": 97.7,
+      "swing_p10_p90": 36.7,
+      "sigma": 14.28
     },
     {
       "rank": 12,
-      "team": "Pending Update",
+      "team": "Hickey's Brawlers",
       "record": "0-0",
-      "projected": 77.37,
-      "median": 77.2,
-      "q1_p25": 67.8,
-      "q3_p75": 86.6,
-      "floor_p10": 59.5,
-      "ceiling_p90": 95.4,
-      "swing_p10_p90": 35.9,
-      "sigma": 14.01
+      "projected": 76.48,
+      "median": 76.5,
+      "q1_p25": 67.0,
+      "q3_p75": 85.9,
+      "floor_p10": 58.6,
+      "ceiling_p90": 94.4,
+      "swing_p10_p90": 35.8,
+      "sigma": 13.97
     },
     {
       "rank": 13,
-      "team": "CROWN ME THE CHAMP!!",
+      "team": "Krista's Team",
       "record": "0-0",
-      "projected": 70.76,
-      "median": 70.9,
-      "q1_p25": 60.9,
-      "q3_p75": 80.7,
-      "floor_p10": 52.1,
-      "ceiling_p90": 89.0,
-      "swing_p10_p90": 36.9,
-      "sigma": 14.42
+      "projected": 71.94,
+      "median": 71.9,
+      "q1_p25": 62.8,
+      "q3_p75": 80.9,
+      "floor_p10": 54.9,
+      "ceiling_p90": 88.9,
+      "swing_p10_p90": 34.0,
+      "sigma": 13.21
     },
     {
       "rank": 14,
-      "team": "Krista's Team",
+      "team": "CROWN ME THE CHAMP!!",
       "record": "0-0",
-      "projected": 70.48,
-      "median": 70.5,
-      "q1_p25": 61.8,
-      "q3_p75": 79.1,
-      "floor_p10": 54.2,
-      "ceiling_p90": 86.8,
-      "swing_p10_p90": 32.6,
-      "sigma": 12.6
+      "projected": 71.79,
+      "median": 72.0,
+      "q1_p25": 61.9,
+      "q3_p75": 81.4,
+      "floor_p10": 52.8,
+      "ceiling_p90": 90.5,
+      "swing_p10_p90": 37.7,
+      "sigma": 14.57
     },
     {
       "rank": 15,
       "team": "pyk's picks",
       "record": "0-0",
-      "projected": 62.79,
-      "median": 62.7,
-      "q1_p25": 53.4,
-      "q3_p75": 71.9,
-      "floor_p10": 45.5,
-      "ceiling_p90": 80.0,
-      "swing_p10_p90": 34.5,
-      "sigma": 13.48
+      "projected": 64.57,
+      "median": 64.5,
+      "q1_p25": 55.2,
+      "q3_p75": 73.9,
+      "floor_p10": 46.8,
+      "ceiling_p90": 82.3,
+      "swing_p10_p90": 35.5,
+      "sigma": 13.82
     },
     {
       "rank": 16,
       "team": "Mad Dawgs",
       "record": "0-0",
-      "projected": 53.98,
-      "median": 53.7,
-      "q1_p25": 45.7,
-      "q3_p75": 62.1,
-      "floor_p10": 38.7,
-      "ceiling_p90": 69.8,
-      "swing_p10_p90": 31.1,
-      "sigma": 12.1
+      "projected": 54.78,
+      "median": 54.6,
+      "q1_p25": 46.4,
+      "q3_p75": 63.1,
+      "floor_p10": 39.2,
+      "ceiling_p90": 70.8,
+      "swing_p10_p90": 31.6,
+      "sigma": 12.27
     }
   ],
   "matchups": [],
@@ -228,71 +228,66 @@
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "team": "DET",
-      "consensus": 23.49,
-      "sigma": 11.11,
+      "consensus": 24.78,
+      "sigma": 11.54,
       "sources": {
         "sleeper": 24.98,
         "espn": 26.27,
-        "cbs": 22.68,
-        "vegas": 20.49
+        "cbs": 22.68
       },
-      "vegas_implied": 20.49
+      "vegas_implied": null
     },
     {
       "name": "Jaxon Smith-Njigba",
       "position": "WR",
       "team": "SEA",
-      "consensus": 21.59,
-      "sigma": 11.49,
+      "consensus": 22.78,
+      "sigma": 11.97,
       "sources": {
         "sleeper": 23.96,
         "espn": 20.89,
-        "cbs": 23.66,
-        "vegas": 18.8
+        "cbs": 23.66
       },
-      "vegas_implied": 18.8
+      "vegas_implied": null
     },
     {
       "name": "Jayden Daniels",
       "position": "QB",
       "team": "WAS",
-      "consensus": 20.87,
-      "sigma": 6.9,
+      "consensus": 21.69,
+      "sigma": 7.06,
       "sources": {
         "sleeper": 20.25,
         "espn": 22.75,
-        "cbs": 22.16,
-        "vegas": 18.96
+        "cbs": 22.16
       },
-      "vegas_implied": 18.96
+      "vegas_implied": null
     },
     {
       "name": "Josh Allen",
       "position": "QB",
       "team": "BUF",
-      "consensus": 20.62,
-      "sigma": 6.61,
+      "consensus": 20.38,
+      "sigma": 6.52,
       "sources": {
         "sleeper": 20.4,
         "espn": 20.34,
-        "cbs": 20.4,
-        "vegas": 21.18
+        "cbs": 20.4
       },
-      "vegas_implied": 21.18
+      "vegas_implied": null
     },
     {
       "name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "consensus": 19.87,
-      "sigma": 6.38,
+      "consensus": 20.13,
+      "sigma": 6.45,
       "sources": {
         "sleeper": 20.01,
         "espn": 20.44,
-        "cbs": 19.9,
-        "vegas": 19.27
+        "cbs": 19.9
       },
-      "vegas_implied": 19.27
+      "vegas_implied": null
     },
     {
       "name": "Brock Purdy",
@@ -310,29 +305,40 @@
       "name": "Bijan Robinson",
       "position": "RB",
       "team": "ATL",
-      "consensus": 19.11,
-      "sigma": 8.81,
+      "consensus": 19.47,
+      "sigma": 8.96,
       "sources": {
         "sleeper": 19.45,
         "espn": 19.3,
-        "cbs": 19.71,
-        "vegas": 18.29
+        "cbs": 19.71
       },
-      "vegas_implied": 18.29
+      "vegas_implied": null
     },
     {
-      "name": "Jared Goff",
-      "position": "QB",
-      "team": "DET",
-      "consensus": 19.08,
-      "sigma": 6.25,
+      "name": "Bucky Irving",
+      "position": "RB",
+      "team": "TB",
+      "consensus": 19.0,
+      "sigma": 9.19,
       "sources": {
-        "sleeper": 19.31,
-        "espn": 18.66,
-        "cbs": 17.24,
-        "vegas": 20.46
+        "sleeper": 18.6,
+        "espn": 21.73,
+        "cbs": 16.08
       },
-      "vegas_implied": 20.46
+      "vegas_implied": null
+    },
+    {
+      "name": "Sam Darnold",
+      "position": "QB",
+      "team": "SEA",
+      "consensus": 18.87,
+      "sigma": 6.11,
+      "sources": {
+        "sleeper": 19.34,
+        "espn": 17.86,
+        "cbs": 19.54
+      },
+      "vegas_implied": null
     },
     {
       "name": "Christian McCaffrey",
@@ -343,66 +349,35 @@
       "sources": {
         "sleeper": 18.31,
         "espn": 17.36,
-        "cbs": 20.96,
-        "vegas": 4.26
+        "cbs": 20.96
       },
-      "vegas_implied": 4.26
+      "vegas_implied": null
     },
     {
-      "name": "Sam Darnold",
+      "name": "Jared Goff",
       "position": "QB",
-      "team": "SEA",
-      "consensus": 18.66,
-      "sigma": 6.03,
+      "team": "DET",
+      "consensus": 18.49,
+      "sigma": 6.01,
       "sources": {
-        "sleeper": 19.34,
-        "espn": 17.86,
-        "cbs": 19.54,
-        "vegas": 18.16
+        "sleeper": 19.31,
+        "espn": 18.66,
+        "cbs": 17.24
       },
-      "vegas_implied": 18.16
+      "vegas_implied": null
     },
     {
       "name": "Jordan Love",
       "position": "QB",
       "team": "GB",
-      "consensus": 17.97,
-      "sigma": 5.91,
+      "consensus": 18.19,
+      "sigma": 6.03,
       "sources": {
         "sleeper": 19.61,
         "espn": 16.48,
-        "cbs": 18.55,
-        "vegas": 17.45
+        "cbs": 18.55
       },
-      "vegas_implied": 17.45
-    },
-    {
-      "name": "Bucky Irving",
-      "position": "RB",
-      "team": "TB",
-      "consensus": 17.89,
-      "sigma": 8.72,
-      "sources": {
-        "sleeper": 18.6,
-        "espn": 21.73,
-        "cbs": 16.08,
-        "vegas": 15.29
-      },
-      "vegas_implied": 15.29
-    },
-    {
-      "name": "Trevor Lawrence",
-      "position": "QB",
-      "team": "JAX",
-      "consensus": 17.61,
-      "sigma": 5.69,
-      "sources": {
-        "sleeper": 17.26,
-        "espn": 18.32,
-        "cbs": 16.61,
-        "vegas": 17.98
-      },
-      "vegas_implied": 17.98
+      "vegas_implied": null
     },
     {
       "name": "Mac Jones",
@@ -416,116 +391,82 @@
       "vegas_implied": null
     },
     {
-      "name": "Caleb Williams",
+      "name": "Trevor Lawrence",
       "position": "QB",
-      "team": "CHI",
-      "consensus": 17.32,
-      "sigma": 5.7,
+      "team": "JAX",
+      "consensus": 17.45,
+      "sigma": 5.65,
       "sources": {
-        "sleeper": 17.25,
-        "espn": 15.49,
-        "cbs": 17.84,
-        "vegas": 18.57
+        "sleeper": 17.26,
+        "espn": 18.32,
+        "cbs": 16.61
       },
-      "vegas_implied": 18.57
-    },
-    {
-      "name": "Joe Milton",
-      "position": "QB",
-      "team": "PHI",
-      "consensus": 16.91,
-      "sigma": 5.72,
-      "sources": {
-        "sleeper": 14.93,
-        "espn": 16.03,
-        "cbs": 16.92,
-        "vegas": 19.27
-      },
-      "vegas_implied": 19.27
-    },
-    {
-      "name": "C.J. Stroud",
-      "position": "QB",
-      "team": "HOU",
-      "consensus": 16.87,
-      "sigma": 5.49,
-      "sources": {
-        "sleeper": 17.72,
-        "espn": 16.09,
-        "cbs": 15.79,
-        "vegas": 17.53
-      },
-      "vegas_implied": 17.53
-    },
-    {
-      "name": "Patrick Mahomes",
-      "position": "QB",
-      "team": "KC",
-      "consensus": 16.42,
-      "sigma": 5.41,
-      "sources": {
-        "sleeper": 17.17,
-        "espn": 14.55,
-        "cbs": 16.4,
-        "vegas": 17.37
-      },
-      "vegas_implied": 17.37
+      "vegas_implied": null
     },
     {
       "name": "James Cook III",
       "position": "RB",
       "team": "BUF",
-      "consensus": 16.33,
-      "sigma": 7.68,
+      "consensus": 17.16,
+      "sigma": 7.96,
       "sources": {
         "sleeper": 17.77,
         "espn": 17.55,
-        "cbs": 15.91,
-        "vegas": 14.4
+        "cbs": 15.91
       },
-      "vegas_implied": 14.4
+      "vegas_implied": null
     },
     {
-      "name": "Dak Prescott",
+      "name": "Caleb Williams",
       "position": "QB",
-      "team": "DAL",
-      "consensus": 16.17,
-      "sigma": 5.33,
+      "team": "CHI",
+      "consensus": 16.79,
+      "sigma": 5.51,
       "sources": {
-        "sleeper": 14.66,
-        "espn": 17.24,
-        "cbs": 15.3,
-        "vegas": 17.1
+        "sleeper": 17.25,
+        "espn": 15.49,
+        "cbs": 17.84
       },
-      "vegas_implied": 17.1
+      "vegas_implied": null
     },
     {
-      "name": "Jonah Coleman",
-      "position": "RB",
-      "team": "DEN",
-      "consensus": 16.1,
-      "sigma": 7.59,
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "team": "HOU",
+      "consensus": 16.59,
+      "sigma": 5.41,
       "sources": {
-        "sleeper": 17.62,
-        "espn": 14.03,
-        "cbs": 15.38,
-        "vegas": 17.05
+        "sleeper": 17.72,
+        "espn": 16.09,
+        "cbs": 15.79
       },
-      "vegas_implied": 17.05
+      "vegas_implied": null
+    },
+    {
+      "name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "team": "DET",
+      "consensus": 16.29,
+      "sigma": 8.54,
+      "sources": {
+        "sleeper": 17.43,
+        "espn": 15.34,
+        "cbs": 16.07
+      },
+      "vegas_implied": null
     },
     {
       "name": "Bo Nix",
       "position": "QB",
       "team": "DEN",
-      "consensus": 16.08,
-      "sigma": 5.26,
+      "consensus": 16.25,
+      "sigma": 5.35,
       "sources": {
         "sleeper": 16.3,
         "espn": 15.11,
-        "cbs": 17.62,
-        "vegas": 15.69
+        "cbs": 17.62
       },
-      "vegas_implied": 15.69
+      "vegas_implied": null
     },
     {
       "name": "Kenneth Walker III",
@@ -541,270 +482,303 @@
       "vegas_implied": null
     },
     {
-      "name": "Amon-Ra St. Brown",
-      "position": "WR",
-      "team": "DET",
-      "consensus": 15.79,
-      "sigma": 8.3,
+      "name": "Patrick Mahomes",
+      "position": "QB",
+      "team": "KC",
+      "consensus": 16.01,
+      "sigma": 5.3,
       "sources": {
-        "sleeper": 17.43,
-        "espn": 15.34,
-        "cbs": 16.07,
-        "vegas": 14.62
+        "sleeper": 17.17,
+        "espn": 14.55,
+        "cbs": 16.4
       },
-      "vegas_implied": 14.62
+      "vegas_implied": null
     },
     {
-      "name": "Cam Ward",
+      "name": "Joe Milton",
       "position": "QB",
-      "team": "TEN",
-      "consensus": 15.72,
-      "sigma": 5.05,
+      "team": "PHI",
+      "consensus": 15.89,
+      "sigma": 5.18,
       "sources": {
-        "sleeper": 15.43,
-        "espn": 15.68,
-        "cbs": 15.36,
-        "vegas": 16.23
+        "sleeper": 14.93,
+        "espn": 16.03,
+        "cbs": 16.92
       },
-      "vegas_implied": 16.23
+      "vegas_implied": null
     },
     {
-      "name": "Baker Mayfield",
+      "name": "Dak Prescott",
       "position": "QB",
-      "team": "TB",
-      "consensus": 15.71,
-      "sigma": 5.12,
+      "team": "DAL",
+      "consensus": 15.77,
+      "sigma": 5.22,
       "sources": {
-        "sleeper": 15.62,
-        "espn": 16.6,
-        "cbs": 14.26,
-        "vegas": 16.0
+        "sleeper": 14.66,
+        "espn": 17.24,
+        "cbs": 15.3
       },
-      "vegas_implied": 16.0
+      "vegas_implied": null
+    },
+    {
+      "name": "Jonah Coleman",
+      "position": "RB",
+      "team": "DEN",
+      "consensus": 15.7,
+      "sigma": 7.45,
+      "sources": {
+        "sleeper": 17.62,
+        "espn": 14.03,
+        "cbs": 15.38
+      },
+      "vegas_implied": null
     },
     {
       "name": "Ja'Marr Chase",
       "position": "WR",
       "team": "CIN",
       "consensus": 15.66,
-      "sigma": 8.27,
+      "sigma": 8.33,
       "sources": {
         "sleeper": 14.8,
         "espn": 17.6,
-        "cbs": 14.31,
-        "vegas": 15.65
+        "cbs": 14.31
       },
-      "vegas_implied": 15.65
+      "vegas_implied": null
+    },
+    {
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "team": "TB",
+      "consensus": 15.58,
+      "sigma": 5.12,
+      "sources": {
+        "sleeper": 15.62,
+        "espn": 16.6,
+        "cbs": 14.26
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Cam Ward",
+      "position": "QB",
+      "team": "TEN",
+      "consensus": 15.5,
+      "sigma": 4.96,
+      "sources": {
+        "sleeper": 15.43,
+        "espn": 15.68,
+        "cbs": 15.36
+      },
+      "vegas_implied": null
     },
     {
       "name": "Kirk Cousins",
       "position": "QB",
       "team": "MIN",
-      "consensus": 15.56,
-      "sigma": 5.08,
+      "consensus": 15.4,
+      "sigma": 5.06,
       "sources": {
         "sleeper": 16.44,
         "espn": 15.37,
-        "cbs": 14.14,
-        "vegas": 15.95
+        "cbs": 14.14
       },
-      "vegas_implied": 15.95
-    },
-    {
-      "name": "Michael Penix Jr.",
-      "position": "QB",
-      "team": "ATL",
-      "consensus": 15.33,
-      "sigma": 5.33,
-      "sources": {
-        "sleeper": 16.42,
-        "espn": 13.93,
-        "cbs": 12.84,
-        "vegas": 17.26
-      },
-      "vegas_implied": 17.26
+      "vegas_implied": null
     },
     {
       "name": "CeeDee Lamb",
       "position": "WR",
       "team": "DAL",
-      "consensus": 15.06,
-      "sigma": 7.91,
+      "consensus": 15.27,
+      "sigma": 8.04,
       "sources": {
         "sleeper": 14.46,
         "espn": 16.66,
-        "cbs": 14.52,
-        "vegas": 14.6
+        "cbs": 14.52
       },
-      "vegas_implied": 14.6
-    },
-    {
-      "name": "J.J. McCarthy",
-      "position": "QB",
-      "team": "NYG",
-      "consensus": 14.89,
-      "sigma": 4.96,
-      "sources": {
-        "sleeper": 13.79,
-        "espn": 15.26,
-        "cbs": 13.46,
-        "vegas": 16.45
-      },
-      "vegas_implied": 16.45
+      "vegas_implied": null
     },
     {
       "name": "Chuba Hubbard",
       "position": "RB",
       "team": "CAR",
-      "consensus": 14.82,
-      "sigma": 7.09,
+      "consensus": 15.21,
+      "sigma": 7.36,
       "sources": {
         "sleeper": 13.86,
         "espn": 17.74,
-        "cbs": 13.74,
-        "vegas": 13.89
+        "cbs": 13.74
       },
-      "vegas_implied": 13.89
+      "vegas_implied": null
     },
     {
       "name": "Justin Jefferson",
       "position": "WR",
       "team": "MIN",
-      "consensus": 14.8,
-      "sigma": 7.71,
+      "consensus": 14.84,
+      "sigma": 7.74,
       "sources": {
         "sleeper": 14.24,
         "espn": 14.97,
-        "cbs": 15.43,
-        "vegas": 14.72
+        "cbs": 15.43
       },
-      "vegas_implied": 14.72
+      "vegas_implied": null
     },
     {
-      "name": "Shedeur Sanders",
+      "name": "Michael Penix Jr.",
       "position": "QB",
-      "team": "CLE",
+      "team": "ATL",
       "consensus": 14.51,
-      "sigma": 5.05,
+      "sigma": 4.99,
       "sources": {
-        "sleeper": 12.87,
-        "espn": 13.12,
-        "cbs": 14.27,
-        "vegas": 17.19
+        "sleeper": 16.42,
+        "espn": 13.93,
+        "cbs": 12.84
       },
-      "vegas_implied": 17.19
+      "vegas_implied": null
     },
     {
       "name": "Tony Pollard",
       "position": "RB",
       "team": "TEN",
-      "consensus": 14.28,
-      "sigma": 6.65,
+      "consensus": 14.5,
+      "sigma": 6.78,
       "sources": {
         "sleeper": 13.2,
         "espn": 15.66,
-        "cbs": 14.67,
-        "vegas": 13.76
+        "cbs": 14.67
       },
-      "vegas_implied": 13.76
+      "vegas_implied": null
     },
     {
       "name": "Matthew Golden",
       "position": "WR",
       "team": "GB",
-      "consensus": 13.86,
-      "sigma": 7.28,
+      "consensus": 14.41,
+      "sigma": 7.5,
       "sources": {
         "sleeper": 14.28,
         "espn": 14.12,
-        "cbs": 14.92,
-        "vegas": 12.6
+        "cbs": 14.92
       },
-      "vegas_implied": 12.6
+      "vegas_implied": null
     },
     {
-      "name": "Spencer Rattler",
+      "name": "J.J. McCarthy",
       "position": "QB",
-      "team": "NO",
-      "consensus": 13.72,
-      "sigma": 4.73,
+      "team": "NYG",
+      "consensus": 14.22,
+      "sigma": 4.65,
       "sources": {
-        "sleeper": 11.8,
-        "espn": 12.8,
-        "cbs": 14.03,
-        "vegas": 15.89
+        "sleeper": 13.79,
+        "espn": 15.26,
+        "cbs": 13.46
       },
-      "vegas_implied": 15.89
+      "vegas_implied": null
     },
     {
-      "name": "Drake London",
-      "position": "WR",
-      "team": "ATL",
-      "consensus": 13.65,
-      "sigma": 7.24,
+      "name": "D'Andre Swift",
+      "position": "RB",
+      "team": "CHI",
+      "consensus": 13.57,
+      "sigma": 6.27,
       "sources": {
-        "sleeper": 15.25,
-        "espn": 12.46,
-        "cbs": 12.29,
-        "vegas": 14.23
+        "sleeper": 13.87,
+        "espn": 12.93,
+        "cbs": 13.99
       },
-      "vegas_implied": 14.23
+      "vegas_implied": null
     },
     {
       "name": "DeVonta Smith",
       "position": "WR",
       "team": "PHI",
-      "consensus": 13.56,
-      "sigma": 7.07,
+      "consensus": 13.57,
+      "sigma": 7.09,
       "sources": {
         "sleeper": 12.91,
         "espn": 13.72,
-        "cbs": 14.2,
-        "vegas": 13.53
+        "cbs": 14.2
       },
-      "vegas_implied": 13.53
-    },
-    {
-      "name": "Blake Corum",
-      "position": "RB",
-      "team": "LAR",
-      "consensus": 13.22,
-      "sigma": 6.12,
-      "sources": {
-        "sleeper": 13.29,
-        "espn": 14.12,
-        "cbs": 12.58,
-        "vegas": 12.85
-      },
-      "vegas_implied": 12.85
-    },
-    {
-      "name": "Matthew Stafford",
-      "position": "QB",
-      "team": "LAR",
-      "consensus": 13.22,
-      "sigma": 4.42,
-      "sources": {
-        "sleeper": 12.19,
-        "espn": 12.0,
-        "cbs": 14.27,
-        "vegas": 14.4
-      },
-      "vegas_implied": 14.4
+      "vegas_implied": null
     },
     {
       "name": "Bryce Young",
       "position": "QB",
       "team": "CAR",
-      "consensus": 13.11,
-      "sigma": 4.35,
+      "consensus": 13.51,
+      "sigma": 4.49,
       "sources": {
         "sleeper": 13.45,
         "espn": 14.61,
-        "cbs": 12.2,
-        "vegas": 12.2
+        "cbs": 12.2
       },
-      "vegas_implied": 12.2
+      "vegas_implied": null
+    },
+    {
+      "name": "Drake London",
+      "position": "WR",
+      "team": "ATL",
+      "consensus": 13.41,
+      "sigma": 7.17,
+      "sources": {
+        "sleeper": 15.25,
+        "espn": 12.46,
+        "cbs": 12.29
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "consensus": 13.38,
+      "sigma": 6.43,
+      "sources": {
+        "sleeper": 13.55,
+        "espn": 14.91,
+        "cbs": 11.23
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Blake Corum",
+      "position": "RB",
+      "team": "LAR",
+      "consensus": 13.38,
+      "sigma": 6.2,
+      "sources": {
+        "sleeper": 13.29,
+        "espn": 14.12,
+        "cbs": 12.58
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "consensus": 13.36,
+      "sigma": 4.34,
+      "sources": {
+        "sleeper": 12.87,
+        "espn": 13.12,
+        "cbs": 14.27
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Javonte Williams",
+      "position": "RB",
+      "team": "DAL",
+      "consensus": 12.96,
+      "sigma": 5.98,
+      "sources": {
+        "sleeper": 12.6,
+        "espn": 13.52,
+        "cbs": 12.72
+      },
+      "vegas_implied": null
     },
     {
       "name": "Trey McBride",
@@ -815,24 +789,48 @@
       "sources": {
         "sleeper": 12.48,
         "espn": 11.89,
-        "cbs": 14.64,
-        "vegas": 2.18
+        "cbs": 14.64
       },
-      "vegas_implied": 2.18
+      "vegas_implied": null
     },
     {
-      "name": "D'Andre Swift",
+      "name": "Rhamondre Stevenson",
       "position": "RB",
-      "team": "CHI",
-      "consensus": 12.74,
-      "sigma": 6.04,
+      "team": "NE",
+      "consensus": 12.89,
+      "sigma": 5.96,
       "sources": {
-        "sleeper": 13.87,
-        "espn": 12.93,
-        "cbs": 13.99,
-        "vegas": 10.79
+        "sleeper": 12.33,
+        "espn": 12.95,
+        "cbs": 13.52
       },
-      "vegas_implied": 10.79
+      "vegas_implied": null
+    },
+    {
+      "name": "Christian Watson",
+      "position": "WR",
+      "team": "GB",
+      "consensus": 12.79,
+      "sigma": 6.88,
+      "sources": {
+        "sleeper": 14.74,
+        "espn": 11.51,
+        "cbs": 11.97
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "consensus": 12.79,
+      "sigma": 4.24,
+      "sources": {
+        "sleeper": 11.8,
+        "espn": 12.8,
+        "cbs": 14.03
+      },
+      "vegas_implied": null
     },
     {
       "name": "Mike Evans",
@@ -843,38 +841,22 @@
       "sources": {
         "sleeper": 13.29,
         "espn": 12.2,
-        "cbs": 12.71,
-        "vegas": 2.4
+        "cbs": 12.71
       },
-      "vegas_implied": 2.4
+      "vegas_implied": null
     },
     {
-      "name": "Zach Charbonnet",
-      "position": "RB",
-      "team": "SEA",
-      "consensus": 12.59,
-      "sigma": 6.11,
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "team": "LAR",
+      "consensus": 12.72,
+      "sigma": 4.26,
       "sources": {
-        "sleeper": 13.55,
-        "espn": 14.91,
-        "cbs": 11.23,
-        "vegas": 10.75
+        "sleeper": 12.19,
+        "espn": 12.0,
+        "cbs": 14.27
       },
-      "vegas_implied": 10.75
-    },
-    {
-      "name": "Rhamondre Stevenson",
-      "position": "RB",
-      "team": "NE",
-      "consensus": 12.54,
-      "sigma": 5.82,
-      "sources": {
-        "sleeper": 12.33,
-        "espn": 12.95,
-        "cbs": 13.52,
-        "vegas": 11.7
-      },
-      "vegas_implied": 11.7
+      "vegas_implied": null
     },
     {
       "name": "Carson Beck",
@@ -890,43 +872,43 @@
       "vegas_implied": null
     },
     {
-      "name": "Christian Watson",
-      "position": "WR",
-      "team": "GB",
-      "consensus": 12.51,
-      "sigma": 6.67,
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "team": "PIT",
+      "consensus": 12.48,
+      "sigma": 4.13,
       "sources": {
-        "sleeper": 14.74,
-        "espn": 11.51,
-        "cbs": 11.97,
-        "vegas": 11.83
+        "sleeper": 11.45,
+        "espn": 13.56,
+        "cbs": 12.4
       },
-      "vegas_implied": 11.83
+      "vegas_implied": null
+    },
+    {
+      "name": "Malik Nabers",
+      "position": "WR",
+      "team": "NYG",
+      "consensus": 12.36,
+      "sigma": 6.46,
+      "sources": {
+        "sleeper": 12.12,
+        "espn": 13.02,
+        "cbs": 11.85
+      },
+      "vegas_implied": null
     },
     {
       "name": "Jaylen Warren",
       "position": "RB",
       "team": "PIT",
-      "consensus": 12.11,
-      "sigma": 5.59,
+      "consensus": 12.19,
+      "sigma": 5.63,
       "sources": {
         "sleeper": 12.23,
         "espn": 12.63,
-        "cbs": 11.6,
-        "vegas": 11.92
+        "cbs": 11.6
       },
-      "vegas_implied": 11.92
-    },
-    {
-      "name": "Kenneth Walker",
-      "position": "WR",
-      "team": "",
-      "consensus": 12.11,
-      "sigma": 6.3,
-      "sources": {
-        "vegas": 12.11
-      },
-      "vegas_implied": 12.11
+      "vegas_implied": null
     },
     {
       "name": "Josh Jacobs",
@@ -937,10 +919,9 @@
       "sources": {
         "sleeper": 11.67,
         "espn": 12.19,
-        "cbs": 12.49,
-        "vegas": 3.33
+        "cbs": 12.49
       },
-      "vegas_implied": 3.33
+      "vegas_implied": null
     },
     {
       "name": "Tee Higgins",
@@ -951,10 +932,22 @@
       "sources": {
         "sleeper": 12.3,
         "espn": 11.31,
-        "cbs": 12.49,
-        "vegas": 2.67
+        "cbs": 12.49
       },
-      "vegas_implied": 2.67
+      "vegas_implied": null
+    },
+    {
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "team": "NE",
+      "consensus": 11.98,
+      "sigma": 3.94,
+      "sources": {
+        "sleeper": 11.53,
+        "espn": 12.98,
+        "cbs": 11.28
+      },
+      "vegas_implied": null
     },
     {
       "name": "Omarion Hampton",
@@ -965,10 +958,9 @@
       "sources": {
         "sleeper": 11.22,
         "espn": 12.39,
-        "cbs": 12.39,
-        "vegas": 2.93
+        "cbs": 12.39
       },
-      "vegas_implied": 2.93
+      "vegas_implied": null
     },
     {
       "name": "Stefon Diggs",
@@ -979,66 +971,61 @@
       "sources": {
         "sleeper": 11.55,
         "espn": 11.22,
-        "cbs": 13.44,
-        "vegas": 2.4
+        "cbs": 13.44
       },
-      "vegas_implied": 2.4
+      "vegas_implied": null
     },
     {
-      "name": "Mason Rudolph",
-      "position": "QB",
-      "team": "PIT",
-      "consensus": 11.89,
-      "sigma": 4.02,
-      "sources": {
-        "sleeper": 11.45,
-        "espn": 13.56,
-        "cbs": 12.4,
-        "vegas": 10.52
-      },
-      "vegas_implied": 10.52
-    },
-    {
-      "name": "Javonte Williams",
-      "position": "RB",
-      "team": "DAL",
-      "consensus": 11.87,
-      "sigma": 5.77,
-      "sources": {
-        "sleeper": 12.6,
-        "espn": 13.52,
-        "cbs": 12.72,
-        "vegas": 9.32
-      },
-      "vegas_implied": 9.32
-    },
-    {
-      "name": "Malik Nabers",
+      "name": "Nico Collins",
       "position": "WR",
-      "team": "NYG",
-      "consensus": 11.82,
-      "sigma": 6.23,
+      "team": "HOU",
+      "consensus": 11.94,
+      "sigma": 6.29,
       "sources": {
-        "sleeper": 12.12,
-        "espn": 13.02,
-        "cbs": 11.85,
-        "vegas": 10.57
+        "sleeper": 12.82,
+        "espn": 10.89,
+        "cbs": 12.17
       },
-      "vegas_implied": 10.57
+      "vegas_implied": null
     },
     {
-      "name": "Tommy DeVito",
-      "position": "QB",
-      "team": "NE",
-      "consensus": 11.79,
-      "sigma": 3.86,
+      "name": "Chris Olave",
+      "position": "WR",
+      "team": "NO",
+      "consensus": 11.72,
+      "sigma": 6.22,
       "sources": {
-        "sleeper": 11.53,
-        "espn": 12.98,
-        "cbs": 11.28,
-        "vegas": 11.37
+        "sleeper": 11.16,
+        "espn": 11.05,
+        "cbs": 13.26
       },
-      "vegas_implied": 11.37
+      "vegas_implied": null
+    },
+    {
+      "name": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
+      "consensus": 11.68,
+      "sigma": 6.09,
+      "sources": {
+        "sleeper": 11.22,
+        "espn": 12.17,
+        "cbs": 11.65
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Luther Burden III",
+      "position": "WR",
+      "team": "CHI",
+      "consensus": 11.68,
+      "sigma": 6.29,
+      "sources": {
+        "sleeper": 12.66,
+        "espn": 9.86,
+        "cbs": 12.72
+      },
+      "vegas_implied": null
     },
     {
       "name": "George Kittle",
@@ -1049,52 +1036,22 @@
       "sources": {
         "sleeper": 11.02,
         "espn": 11.41,
-        "cbs": 12.71,
-        "vegas": 2.5
+        "cbs": 12.71
       },
-      "vegas_implied": 2.5
+      "vegas_implied": null
     },
     {
-      "name": "Nico Collins",
-      "position": "WR",
-      "team": "HOU",
-      "consensus": 11.63,
-      "sigma": 6.12,
+      "name": "Kyren Williams",
+      "position": "RB",
+      "team": "LAR",
+      "consensus": 11.46,
+      "sigma": 5.91,
       "sources": {
-        "sleeper": 12.82,
-        "espn": 10.89,
-        "cbs": 12.17,
-        "vegas": 10.89
+        "sleeper": 10.75,
+        "espn": 14.2,
+        "cbs": 8.92
       },
-      "vegas_implied": 10.89
-    },
-    {
-      "name": "George Pickens",
-      "position": "WR",
-      "team": "DAL",
-      "consensus": 11.59,
-      "sigma": 6.04,
-      "sources": {
-        "sleeper": 11.22,
-        "espn": 12.17,
-        "cbs": 11.65,
-        "vegas": 11.38
-      },
-      "vegas_implied": 11.38
-    },
-    {
-      "name": "Luther Burden III",
-      "position": "WR",
-      "team": "CHI",
-      "consensus": 11.54,
-      "sigma": 6.15,
-      "sources": {
-        "sleeper": 12.66,
-        "espn": 9.86,
-        "cbs": 12.72,
-        "vegas": 11.22
-      },
-      "vegas_implied": 11.22
+      "vegas_implied": null
     },
     {
       "name": "Justin Herbert",
@@ -1110,88 +1067,69 @@
       "vegas_implied": null
     },
     {
-      "name": "Chris Olave",
-      "position": "WR",
-      "team": "NO",
-      "consensus": 11.11,
-      "sigma": 5.96,
-      "sources": {
-        "sleeper": 11.16,
-        "espn": 11.05,
-        "cbs": 13.26,
-        "vegas": 9.66
-      },
-      "vegas_implied": 9.66
-    },
-    {
-      "name": "Chase Brown",
-      "position": "RB",
-      "team": "CIN",
-      "consensus": 11.03,
-      "sigma": 5.16,
-      "sources": {
-        "sleeper": 10.14,
-        "espn": 11.05,
-        "cbs": 12.39,
-        "vegas": 10.84
-      },
-      "vegas_implied": 10.84
-    },
-    {
-      "name": "Kyren Williams",
-      "position": "RB",
-      "team": "LAR",
-      "consensus": 11.02,
-      "sigma": 5.56,
-      "sources": {
-        "sleeper": 10.75,
-        "espn": 14.2,
-        "cbs": 8.92,
-        "vegas": 9.98
-      },
-      "vegas_implied": 9.98
-    },
-    {
-      "name": "Jacory Croskey-Merritt",
-      "position": "RB",
-      "team": "WAS",
-      "consensus": 10.83,
-      "sigma": 5.04,
-      "sources": {
-        "sleeper": 10.34,
-        "espn": 11.69,
-        "cbs": 10.07,
-        "vegas": 11.03
-      },
-      "vegas_implied": 11.03
-    },
-    {
       "name": "Carnell Tate",
       "position": "WR",
       "team": "TEN",
-      "consensus": 10.81,
-      "sigma": 5.71,
+      "consensus": 11.32,
+      "sigma": 5.92,
       "sources": {
         "sleeper": 11.47,
         "espn": 10.71,
-        "cbs": 11.89,
-        "vegas": 9.62
+        "cbs": 11.89
       },
-      "vegas_implied": 9.62
+      "vegas_implied": null
     },
     {
       "name": "Jameson Williams",
       "position": "WR",
       "team": "DET",
-      "consensus": 10.77,
-      "sigma": 5.64,
+      "consensus": 11.12,
+      "sigma": 5.8,
       "sources": {
         "sleeper": 11.58,
         "espn": 10.79,
-        "cbs": 10.95,
-        "vegas": 9.96
+        "cbs": 10.95
       },
-      "vegas_implied": 9.96
+      "vegas_implied": null
+    },
+    {
+      "name": "Chase Brown",
+      "position": "RB",
+      "team": "CIN",
+      "consensus": 11.11,
+      "sigma": 5.23,
+      "sources": {
+        "sleeper": 10.14,
+        "espn": 11.05,
+        "cbs": 12.39
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "DJ Moore",
+      "position": "WR",
+      "team": "BUF",
+      "consensus": 10.91,
+      "sigma": 5.7,
+      "sources": {
+        "sleeper": 10.96,
+        "espn": 11.36,
+        "cbs": 10.3
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "team": "WAS",
+      "consensus": 10.75,
+      "sigma": 5.02,
+      "sources": {
+        "sleeper": 10.34,
+        "espn": 11.69,
+        "cbs": 10.07
+      },
+      "vegas_implied": null
     },
     {
       "name": "Bhayshul Tuten",
@@ -1202,38 +1140,48 @@
       "sources": {
         "sleeper": 13.1,
         "espn": 15.52,
-        "cbs": 1.69,
-        "vegas": 2.82
+        "cbs": 1.69
       },
-      "vegas_implied": 2.82
+      "vegas_implied": null
+    },
+    {
+      "name": "Quinshon Judkins",
+      "position": "RB",
+      "team": "CLE",
+      "consensus": 10.5,
+      "sigma": 4.85,
+      "sources": {
+        "sleeper": 10.83,
+        "espn": 10.55,
+        "cbs": 10.03
+      },
+      "vegas_implied": null
     },
     {
       "name": "Tetairoa McMillan",
       "position": "WR",
       "team": "CAR",
-      "consensus": 10.36,
-      "sigma": 5.49,
+      "consensus": 10.44,
+      "sigma": 5.58,
       "sources": {
         "sleeper": 10.97,
         "espn": 11.17,
-        "cbs": 8.88,
-        "vegas": 10.17
+        "cbs": 8.88
       },
-      "vegas_implied": 10.17
+      "vegas_implied": null
     },
     {
-      "name": "DJ Moore",
+      "name": "Rome Odunze",
       "position": "WR",
-      "team": "BUF",
-      "consensus": 10.26,
-      "sigma": 5.46,
+      "team": "CHI",
+      "consensus": 10.42,
+      "sigma": 5.45,
       "sources": {
-        "sleeper": 10.96,
-        "espn": 11.36,
-        "cbs": 10.3,
-        "vegas": 8.73
+        "sleeper": 10.55,
+        "espn": 9.81,
+        "cbs": 11.0
       },
-      "vegas_implied": 8.73
+      "vegas_implied": null
     },
     {
       "name": "Will Reichard",
@@ -1262,6 +1210,32 @@
       "vegas_implied": null
     },
     {
+      "name": "Jordan Mason",
+      "position": "RB",
+      "team": "MIN",
+      "consensus": 10.14,
+      "sigma": 4.75,
+      "sources": {
+        "sleeper": 10.77,
+        "espn": 10.38,
+        "cbs": 9.04
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "team": "MIA",
+      "consensus": 10.09,
+      "sigma": 4.98,
+      "sources": {
+        "sleeper": 8.52,
+        "espn": 12.03,
+        "cbs": 9.65
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Drew Stevens",
       "position": "K",
       "team": "WAS",
@@ -1275,18 +1249,30 @@
       "vegas_implied": null
     },
     {
-      "name": "Rome Odunze",
-      "position": "WR",
-      "team": "CHI",
-      "consensus": 10.03,
-      "sigma": 5.28,
+      "name": "Travis Etienne Jr.",
+      "position": "RB",
+      "team": "NO",
+      "consensus": 10.04,
+      "sigma": 4.88,
       "sources": {
-        "sleeper": 10.55,
-        "espn": 9.81,
-        "cbs": 11.0,
-        "vegas": 9.13
+        "sleeper": 9.65,
+        "espn": 11.65,
+        "cbs": 8.51
       },
-      "vegas_implied": 9.13
+      "vegas_implied": null
+    },
+    {
+      "name": "Aaron Jones Sr.",
+      "position": "RB",
+      "team": "MIN",
+      "consensus": 10.01,
+      "sigma": 4.62,
+      "sources": {
+        "sleeper": 10.43,
+        "espn": 9.88,
+        "cbs": 9.64
+      },
+      "vegas_implied": null
     },
     {
       "name": "Cam Little",
@@ -1302,20 +1288,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "team": "MIA",
-      "consensus": 9.88,
-      "sigma": 4.79,
-      "sources": {
-        "sleeper": 8.52,
-        "espn": 12.03,
-        "cbs": 9.65,
-        "vegas": 9.38
-      },
-      "vegas_implied": 9.38
-    },
-    {
       "name": "Cam Skattebo",
       "position": "RB",
       "team": "NYG",
@@ -1324,10 +1296,22 @@
       "sources": {
         "sleeper": 8.43,
         "espn": 10.24,
-        "cbs": 11.12,
-        "vegas": 3.07
+        "cbs": 11.12
       },
-      "vegas_implied": 3.07
+      "vegas_implied": null
+    },
+    {
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "team": "NYG",
+      "consensus": 9.74,
+      "sigma": 5.53,
+      "sources": {
+        "sleeper": 11.2,
+        "espn": 8.48,
+        "cbs": 9.5
+      },
+      "vegas_implied": null
     },
     {
       "name": "Ka'imi Fairbairn",
@@ -1382,32 +1366,17 @@
       "vegas_implied": null
     },
     {
-      "name": "Travis Etienne Jr.",
-      "position": "RB",
-      "team": "NO",
-      "consensus": 9.59,
-      "sigma": 4.65,
+      "name": "Rashee Rice",
+      "position": "WR",
+      "team": "KC",
+      "consensus": 9.6,
+      "sigma": 5.24,
       "sources": {
-        "sleeper": 9.65,
-        "espn": 11.65,
-        "cbs": 8.51,
-        "vegas": 8.53
+        "sleeper": 11.2,
+        "espn": 8.0,
+        "cbs": 9.62
       },
-      "vegas_implied": 8.53
-    },
-    {
-      "name": "Jordan Mason",
-      "position": "RB",
-      "team": "MIN",
-      "consensus": 9.57,
-      "sigma": 4.56,
-      "sources": {
-        "sleeper": 10.77,
-        "espn": 10.38,
-        "cbs": 9.04,
-        "vegas": 8.23
-      },
-      "vegas_implied": 8.23
+      "vegas_implied": null
     },
     {
       "name": "Denver Broncos",
@@ -1417,10 +1386,9 @@
       "sigma": 6.54,
       "sources": {
         "sleeper": 11.51,
-        "espn": 7.61,
-        "vegas": 1.05
+        "espn": 7.61
       },
-      "vegas_implied": 1.05
+      "vegas_implied": null
     },
     {
       "name": "Jason Myers",
@@ -1449,32 +1417,30 @@
       "vegas_implied": null
     },
     {
-      "name": "Quinshon Judkins",
-      "position": "RB",
-      "team": "CLE",
-      "consensus": 9.49,
-      "sigma": 4.68,
+      "name": "Sam LaPorta",
+      "position": "TE",
+      "team": "DET",
+      "consensus": 9.43,
+      "sigma": 5.25,
       "sources": {
-        "sleeper": 10.83,
-        "espn": 10.55,
-        "cbs": 10.03,
-        "vegas": 7.14
+        "sleeper": 10.35,
+        "espn": 8.94,
+        "cbs": 8.9
       },
-      "vegas_implied": 7.14
+      "vegas_implied": null
     },
     {
-      "name": "Isaiah Likely",
+      "name": "T.J. Hockenson",
       "position": "TE",
-      "team": "NYG",
-      "consensus": 9.48,
-      "sigma": 5.35,
+      "team": "MIN",
+      "consensus": 9.37,
+      "sigma": 5.26,
       "sources": {
-        "sleeper": 11.2,
-        "espn": 8.48,
-        "cbs": 9.5,
-        "vegas": 8.86
+        "sleeper": 8.41,
+        "espn": 9.42,
+        "cbs": 10.51
       },
-      "vegas_implied": 8.86
+      "vegas_implied": null
     },
     {
       "name": "Jakobi Meyers",
@@ -1485,24 +1451,22 @@
       "sources": {
         "sleeper": 9.04,
         "espn": 10.97,
-        "cbs": 7.75,
-        "vegas": 2.09
+        "cbs": 7.75
       },
-      "vegas_implied": 2.09
+      "vegas_implied": null
     },
     {
-      "name": "Aaron Jones Sr.",
-      "position": "RB",
-      "team": "MIN",
-      "consensus": 9.35,
-      "sigma": 4.45,
+      "name": "Travis Kelce",
+      "position": "TE",
+      "team": "KC",
+      "consensus": 9.34,
+      "sigma": 5.15,
       "sources": {
-        "sleeper": 10.43,
-        "espn": 9.88,
-        "cbs": 9.64,
-        "vegas": 7.81
+        "sleeper": 9.69,
+        "espn": 8.87,
+        "cbs": 9.48
       },
-      "vegas_implied": 7.81
+      "vegas_implied": null
     },
     {
       "name": "Dominic Zvada",
@@ -1516,20 +1480,6 @@
         "cbs": 7.7
       },
       "vegas_implied": null
-    },
-    {
-      "name": "T.J. Hockenson",
-      "position": "TE",
-      "team": "MIN",
-      "consensus": 9.33,
-      "sigma": 5.2,
-      "sources": {
-        "sleeper": 8.41,
-        "espn": 9.42,
-        "cbs": 10.51,
-        "vegas": 9.21
-      },
-      "vegas_implied": 9.21
     },
     {
       "name": "Brandon Aubrey",
@@ -1553,10 +1503,9 @@
       "sources": {
         "sleeper": 9.0,
         "espn": 8.9,
-        "cbs": 10.25,
-        "vegas": 1.62
+        "cbs": 10.25
       },
-      "vegas_implied": 1.62
+      "vegas_implied": null
     },
     {
       "name": "Wil Lutz",
@@ -1572,18 +1521,17 @@
       "vegas_implied": null
     },
     {
-      "name": "Rashee Rice",
-      "position": "WR",
-      "team": "KC",
-      "consensus": 9.18,
-      "sigma": 5.0,
+      "name": "Jadarian Price",
+      "position": "RB",
+      "team": "SEA",
+      "consensus": 9.28,
+      "sigma": 4.35,
       "sources": {
-        "sleeper": 11.2,
-        "espn": 8.0,
-        "cbs": 9.62,
-        "vegas": 8.2
+        "sleeper": 8.51,
+        "espn": 9.32,
+        "cbs": 10.18
       },
-      "vegas_implied": 8.2
+      "vegas_implied": null
     },
     {
       "name": "Max Brosmer",
@@ -1597,18 +1545,17 @@
       "vegas_implied": null
     },
     {
-      "name": "Travis Kelce",
-      "position": "TE",
-      "team": "KC",
+      "name": "Emeka Egbuka",
+      "position": "WR",
+      "team": "TB",
       "consensus": 9.17,
-      "sigma": 5.06,
+      "sigma": 4.84,
       "sources": {
-        "sleeper": 9.69,
-        "espn": 8.87,
-        "cbs": 9.48,
-        "vegas": 8.77
+        "sleeper": 8.25,
+        "espn": 9.89,
+        "cbs": 9.4
       },
-      "vegas_implied": 8.77
+      "vegas_implied": null
     },
     {
       "name": "Chris Boswell",
@@ -1624,32 +1571,17 @@
       "vegas_implied": null
     },
     {
-      "name": "Sam LaPorta",
-      "position": "TE",
-      "team": "DET",
-      "consensus": 9.01,
-      "sigma": 5.05,
+      "name": "Kyle McCord",
+      "position": "QB",
+      "team": "MIA",
+      "consensus": 8.95,
+      "sigma": 3.56,
       "sources": {
-        "sleeper": 10.35,
-        "espn": 8.94,
-        "cbs": 8.9,
-        "vegas": 8.02
+        "sleeper": 6.75,
+        "espn": 9.61,
+        "cbs": 10.88
       },
-      "vegas_implied": 8.02
-    },
-    {
-      "name": "Emeka Egbuka",
-      "position": "WR",
-      "team": "TB",
-      "consensus": 8.98,
-      "sigma": 4.73,
-      "sources": {
-        "sleeper": 8.25,
-        "espn": 9.89,
-        "cbs": 9.4,
-        "vegas": 8.55
-      },
-      "vegas_implied": 8.55
+      "vegas_implied": null
     },
     {
       "name": "Joey Slye",
@@ -1676,6 +1608,32 @@
       "vegas_implied": null
     },
     {
+      "name": "Jalen Coker",
+      "position": "WR",
+      "team": "CAR",
+      "consensus": 8.89,
+      "sigma": 4.8,
+      "sources": {
+        "sleeper": 9.47,
+        "espn": 9.57,
+        "cbs": 7.3
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Jaylen Waddle",
+      "position": "WR",
+      "team": "DEN",
+      "consensus": 8.88,
+      "sigma": 4.76,
+      "sources": {
+        "sleeper": 9.77,
+        "espn": 7.62,
+        "cbs": 9.36
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Harold Fannin Jr.",
       "position": "TE",
       "team": "CLE",
@@ -1684,10 +1642,9 @@
       "sources": {
         "sleeper": 9.11,
         "espn": 7.89,
-        "cbs": 9.77,
-        "vegas": 1.65
+        "cbs": 9.77
       },
-      "vegas_implied": 1.65
+      "vegas_implied": null
     },
     {
       "name": "Kareem Hunt",
@@ -1751,6 +1708,19 @@
       "vegas_implied": null
     },
     {
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "team": "GB",
+      "consensus": 8.65,
+      "sigma": 4.86,
+      "sources": {
+        "sleeper": 9.3,
+        "espn": 7.52,
+        "cbs": 9.23
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Cairo Santos",
       "position": "K",
       "team": "CHI",
@@ -1762,34 +1732,6 @@
         "cbs": 8.3
       },
       "vegas_implied": null
-    },
-    {
-      "name": "Jalen Coker",
-      "position": "WR",
-      "team": "CAR",
-      "consensus": 8.61,
-      "sigma": 4.62,
-      "sources": {
-        "sleeper": 9.47,
-        "espn": 9.57,
-        "cbs": 7.3,
-        "vegas": 7.97
-      },
-      "vegas_implied": 7.97
-    },
-    {
-      "name": "Jaylen Waddle",
-      "position": "WR",
-      "team": "DEN",
-      "consensus": 8.58,
-      "sigma": 4.59,
-      "sources": {
-        "sleeper": 9.77,
-        "espn": 7.62,
-        "cbs": 9.36,
-        "vegas": 7.86
-      },
-      "vegas_implied": 7.86
     },
     {
       "name": "Deebo Samuel Sr.",
@@ -1826,10 +1768,9 @@
       "sources": {
         "sleeper": 7.69,
         "espn": 8.95,
-        "cbs": 8.79,
-        "vegas": 1.62
+        "cbs": 8.79
       },
-      "vegas_implied": 1.62
+      "vegas_implied": null
     },
     {
       "name": "Dallas Goedert",
@@ -1839,6 +1780,19 @@
       "sigma": 4.64,
       "sources": {
         "cbs": 8.44
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Khalil Shakir",
+      "position": "WR",
+      "team": "BUF",
+      "consensus": 8.39,
+      "sigma": 4.41,
+      "sources": {
+        "sleeper": 7.69,
+        "espn": 8.57,
+        "cbs": 9.03
       },
       "vegas_implied": null
     },
@@ -1864,10 +1818,9 @@
       "sources": {
         "sleeper": 8.98,
         "espn": 7.98,
-        "cbs": 7.97,
-        "vegas": 1.66
+        "cbs": 7.97
       },
-      "vegas_implied": 1.66
+      "vegas_implied": null
     },
     {
       "name": "Jake Elliott",
@@ -1883,20 +1836,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Tucker Kraft",
-      "position": "TE",
-      "team": "GB",
-      "consensus": 8.28,
-      "sigma": 4.67,
-      "sources": {
-        "sleeper": 9.3,
-        "espn": 7.52,
-        "cbs": 9.23,
-        "vegas": 7.44
-      },
-      "vegas_implied": 7.44
-    },
-    {
       "name": "Buffalo Bills",
       "position": "DEF",
       "team": "BUF",
@@ -1904,10 +1843,9 @@
       "sigma": 5.16,
       "sources": {
         "sleeper": 8.87,
-        "espn": 7.47,
-        "vegas": 0.8
+        "espn": 7.47
       },
-      "vegas_implied": 0.8
+      "vegas_implied": null
     },
     {
       "name": "Tampa Bay Buccaneers",
@@ -1917,10 +1855,9 @@
       "sigma": 5.18,
       "sources": {
         "sleeper": 8.95,
-        "espn": 7.35,
-        "vegas": 1.14
+        "espn": 7.35
       },
-      "vegas_implied": 1.14
+      "vegas_implied": null
     },
     {
       "name": "Cameron Dicker",
@@ -1934,20 +1871,6 @@
         "cbs": 7.8
       },
       "vegas_implied": null
-    },
-    {
-      "name": "Kyle McCord",
-      "position": "QB",
-      "team": "MIA",
-      "consensus": 8.14,
-      "sigma": 3.43,
-      "sources": {
-        "sleeper": 6.75,
-        "espn": 9.61,
-        "cbs": 10.88,
-        "vegas": 6.23
-      },
-      "vegas_implied": 6.23
     },
     {
       "name": "Eddy Pineiro",
@@ -1976,32 +1899,17 @@
       "vegas_implied": null
     },
     {
-      "name": "David Montgomery",
-      "position": "RB",
-      "team": "HOU",
-      "consensus": 8.05,
-      "sigma": 3.73,
+      "name": "DK Metcalf",
+      "position": "WR",
+      "team": "PIT",
+      "consensus": 8.08,
+      "sigma": 4.29,
       "sources": {
-        "sleeper": 8.16,
-        "espn": 8.06,
-        "cbs": 7.44,
-        "vegas": 8.37
+        "sleeper": 7.15,
+        "espn": 8.78,
+        "cbs": 8.38
       },
-      "vegas_implied": 8.37
-    },
-    {
-      "name": "Jadarian Price",
-      "position": "RB",
-      "team": "SEA",
-      "consensus": 8.01,
-      "sigma": 4.32,
-      "sources": {
-        "sleeper": 8.51,
-        "espn": 9.32,
-        "cbs": 10.18,
-        "vegas": 5.04
-      },
-      "vegas_implied": 5.04
+      "vegas_implied": null
     },
     {
       "name": "Philadelphia Eagles",
@@ -2029,18 +1937,17 @@
       "vegas_implied": null
     },
     {
-      "name": "Khalil Shakir",
-      "position": "WR",
-      "team": "BUF",
-      "consensus": 7.91,
-      "sigma": 4.23,
+      "name": "David Montgomery",
+      "position": "RB",
+      "team": "HOU",
+      "consensus": 7.92,
+      "sigma": 3.66,
       "sources": {
-        "sleeper": 7.69,
-        "espn": 8.57,
-        "cbs": 9.03,
-        "vegas": 6.81
+        "sleeper": 8.16,
+        "espn": 8.06,
+        "cbs": 7.44
       },
-      "vegas_implied": 6.81
+      "vegas_implied": null
     },
     {
       "name": "Cincinnati Bengals",
@@ -2050,10 +1957,9 @@
       "sigma": 4.97,
       "sources": {
         "sleeper": 8.58,
-        "espn": 7.07,
-        "vegas": 0.55
+        "espn": 7.07
       },
-      "vegas_implied": 0.55
+      "vegas_implied": null
     },
     {
       "name": "Green Bay Packers",
@@ -2063,10 +1969,9 @@
       "sigma": 4.93,
       "sources": {
         "sleeper": 8.5,
-        "espn": 7.07,
-        "vegas": 0.67
+        "espn": 7.07
       },
-      "vegas_implied": 0.67
+      "vegas_implied": null
     },
     {
       "name": "Chris Rodriguez Jr.",
@@ -2077,10 +1982,9 @@
       "sources": {
         "sleeper": 6.96,
         "espn": 5.88,
-        "cbs": 11.0,
-        "vegas": 2.81
+        "cbs": 11.0
       },
-      "vegas_implied": 2.81
+      "vegas_implied": null
     },
     {
       "name": "Charlie Smyth",
@@ -2130,38 +2034,35 @@
       "sources": {
         "sleeper": 9.35,
         "espn": 7.59,
-        "cbs": 5.59,
-        "vegas": 1.31
+        "cbs": 5.59
       },
-      "vegas_implied": 1.31
+      "vegas_implied": null
+    },
+    {
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "team": "CHI",
+      "consensus": 7.59,
+      "sigma": 3.61,
+      "sources": {
+        "sleeper": 6.59,
+        "espn": 8.03,
+        "cbs": 8.29
+      },
+      "vegas_implied": null
     },
     {
       "name": "Konata Mumpfield",
       "position": "WR",
       "team": "LAR",
-      "consensus": 7.62,
-      "sigma": 4.06,
+      "consensus": 7.55,
+      "sigma": 4.07,
       "sources": {
         "sleeper": 7.21,
         "espn": 6.85,
-        "cbs": 8.85,
-        "vegas": 7.8
+        "cbs": 8.85
       },
-      "vegas_implied": 7.8
-    },
-    {
-      "name": "DK Metcalf",
-      "position": "WR",
-      "team": "PIT",
-      "consensus": 7.61,
-      "sigma": 4.09,
-      "sources": {
-        "sleeper": 7.15,
-        "espn": 8.78,
-        "cbs": 8.38,
-        "vegas": 6.49
-      },
-      "vegas_implied": 6.49
+      "vegas_implied": null
     },
     {
       "name": "San Francisco 49ers",
@@ -2176,6 +2077,45 @@
       "vegas_implied": null
     },
     {
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "team": "PIT",
+      "consensus": 7.49,
+      "sigma": 3.53,
+      "sources": {
+        "sleeper": 8.34,
+        "espn": 6.85,
+        "cbs": 7.22
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "consensus": 7.45,
+      "sigma": 3.97,
+      "sources": {
+        "sleeper": 6.51,
+        "espn": 7.84,
+        "cbs": 8.13
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "consensus": 7.45,
+      "sigma": 3.62,
+      "sources": {
+        "sleeper": 7.75,
+        "espn": 8.26,
+        "cbs": 6.06
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Minnesota Vikings",
       "position": "DEF",
       "team": "MIN",
@@ -2183,10 +2123,9 @@
       "sigma": 5.08,
       "sources": {
         "sleeper": 8.94,
-        "espn": 5.97,
-        "vegas": 0.92
+        "espn": 5.97
       },
-      "vegas_implied": 0.92
+      "vegas_implied": null
     },
     {
       "name": "Treylon Burks",
@@ -2197,38 +2136,61 @@
       "sources": {
         "sleeper": 7.39,
         "espn": 7.45,
-        "cbs": 7.47,
-        "vegas": 1.53
+        "cbs": 7.47
       },
-      "vegas_implied": 1.53
+      "vegas_implied": null
+    },
+    {
+      "name": "Dalton Kincaid",
+      "position": "TE",
+      "team": "BUF",
+      "consensus": 7.4,
+      "sigma": 4.16,
+      "sources": {
+        "sleeper": 7.85,
+        "espn": 6.45,
+        "cbs": 8.01
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Dylan Sampson",
+      "position": "RB",
+      "team": "CLE",
+      "consensus": 7.39,
+      "sigma": 3.4,
+      "sources": {
+        "sleeper": 7.46,
+        "espn": 7.48,
+        "cbs": 7.18
+      },
+      "vegas_implied": null
     },
     {
       "name": "Kyle Pitts Sr.",
       "position": "TE",
       "team": "ATL",
-      "consensus": 7.36,
-      "sigma": 4.11,
+      "consensus": 7.31,
+      "sigma": 4.1,
       "sources": {
         "sleeper": 8.2,
         "espn": 6.61,
-        "cbs": 7.07,
-        "vegas": 7.49
+        "cbs": 7.07
       },
-      "vegas_implied": 7.49
+      "vegas_implied": null
     },
     {
-      "name": "Rico Dowdle",
+      "name": "Emmett Johnson",
       "position": "RB",
-      "team": "PIT",
-      "consensus": 7.32,
-      "sigma": 3.44,
+      "team": "KC",
+      "consensus": 7.3,
+      "sigma": 3.98,
       "sources": {
-        "sleeper": 8.34,
-        "espn": 6.85,
-        "cbs": 7.22,
-        "vegas": 6.94
+        "sleeper": 6.77,
+        "espn": 5.76,
+        "cbs": 9.88
       },
-      "vegas_implied": 6.94
+      "vegas_implied": null
     },
     {
       "name": "Daniel Carlson",
@@ -2257,20 +2219,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Caleb Douglas",
-      "position": "WR",
-      "team": "MIA",
-      "consensus": 7.24,
-      "sigma": 3.85,
-      "sources": {
-        "sleeper": 6.51,
-        "espn": 7.84,
-        "cbs": 8.13,
-        "vegas": 6.75
-      },
-      "vegas_implied": 6.75
-    },
-    {
       "name": "Taysom Hill",
       "position": "TE",
       "team": "",
@@ -2280,20 +2228,6 @@
         "espn": 7.22
       },
       "vegas_implied": null
-    },
-    {
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "consensus": 7.21,
-      "sigma": 3.47,
-      "sources": {
-        "sleeper": 7.75,
-        "espn": 8.26,
-        "cbs": 6.06,
-        "vegas": 6.65
-      },
-      "vegas_implied": 6.65
     },
     {
       "name": "Jordan Addison",
@@ -2312,15 +2246,27 @@
       "name": "Malachi Fields",
       "position": "WR",
       "team": "NYG",
-      "consensus": 7.08,
-      "sigma": 3.81,
+      "consensus": 7.17,
+      "sigma": 3.91,
       "sources": {
         "sleeper": 6.52,
         "espn": 8.49,
-        "cbs": 6.33,
-        "vegas": 6.89
+        "cbs": 6.33
       },
-      "vegas_implied": 6.89
+      "vegas_implied": null
+    },
+    {
+      "name": "Jordyn Tyson",
+      "position": "WR",
+      "team": "NO",
+      "consensus": 7.13,
+      "sigma": 3.79,
+      "sources": {
+        "sleeper": 7.0,
+        "espn": 6.52,
+        "cbs": 8.05
+      },
+      "vegas_implied": null
     },
     {
       "name": "RJ Harvey",
@@ -2347,46 +2293,17 @@
       "vegas_implied": null
     },
     {
-      "name": "Emmett Johnson",
-      "position": "RB",
-      "team": "KC",
-      "consensus": 7.02,
-      "sigma": 3.72,
-      "sources": {
-        "sleeper": 6.77,
-        "espn": 5.76,
-        "cbs": 9.88,
-        "vegas": 6.39
-      },
-      "vegas_implied": 6.39
-    },
-    {
-      "name": "Dalton Kincaid",
+      "name": "AJ Barner",
       "position": "TE",
-      "team": "BUF",
-      "consensus": 6.99,
-      "sigma": 3.97,
+      "team": "SEA",
+      "consensus": 7.04,
+      "sigma": 4.0,
       "sources": {
-        "sleeper": 7.85,
-        "espn": 6.45,
-        "cbs": 8.01,
-        "vegas": 6.03
+        "sleeper": 6.97,
+        "espn": 7.98,
+        "cbs": 5.95
       },
-      "vegas_implied": 6.03
-    },
-    {
-      "name": "Kyle Monangai",
-      "position": "RB",
-      "team": "CHI",
-      "consensus": 6.98,
-      "sigma": 3.46,
-      "sources": {
-        "sleeper": 6.59,
-        "espn": 8.03,
-        "cbs": 8.29,
-        "vegas": 5.56
-      },
-      "vegas_implied": 5.56
+      "vegas_implied": null
     },
     {
       "name": "Houston Texans",
@@ -2396,24 +2313,9 @@
       "sigma": 4.65,
       "sources": {
         "sleeper": 8.18,
-        "espn": 5.75,
-        "vegas": 0.67
+        "espn": 5.75
       },
-      "vegas_implied": 0.67
-    },
-    {
-      "name": "Jordyn Tyson",
-      "position": "WR",
-      "team": "NO",
-      "consensus": 6.89,
-      "sigma": 3.66,
-      "sources": {
-        "sleeper": 7.0,
-        "espn": 6.52,
-        "cbs": 8.05,
-        "vegas": 6.32
-      },
-      "vegas_implied": 6.32
+      "vegas_implied": null
     },
     {
       "name": "Brenton Strange",
@@ -2424,52 +2326,48 @@
       "sources": {
         "sleeper": 6.93,
         "espn": 6.88,
-        "cbs": 6.7,
-        "vegas": 1.45
+        "cbs": 6.7
       },
-      "vegas_implied": 1.45
+      "vegas_implied": null
+    },
+    {
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "consensus": 6.82,
+      "sigma": 3.62,
+      "sources": {
+        "sleeper": 6.15,
+        "espn": 6.85,
+        "cbs": 7.63
+      },
+      "vegas_implied": null
     },
     {
       "name": "Josh Downs",
       "position": "WR",
       "team": "KC",
-      "consensus": 6.83,
-      "sigma": 3.74,
+      "consensus": 6.82,
+      "sigma": 3.83,
       "sources": {
         "sleeper": 6.59,
         "espn": 5.7,
-        "cbs": 8.53,
-        "vegas": 6.84
+        "cbs": 8.53
       },
-      "vegas_implied": 6.84
+      "vegas_implied": null
     },
     {
-      "name": "Makai Lemon",
+      "name": "Tank Dell",
       "position": "WR",
-      "team": "PHI",
-      "consensus": 6.79,
-      "sigma": 3.6,
+      "team": "HOU",
+      "consensus": 6.76,
+      "sigma": 3.68,
       "sources": {
-        "sleeper": 6.3,
-        "espn": 6.08,
-        "cbs": 7.25,
-        "vegas": 7.49
+        "sleeper": 6.35,
+        "espn": 6.1,
+        "cbs": 8.1
       },
-      "vegas_implied": 7.49
-    },
-    {
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "consensus": 6.78,
-      "sigma": 3.84,
-      "sources": {
-        "sleeper": 6.97,
-        "espn": 7.98,
-        "cbs": 5.95,
-        "vegas": 6.16
-      },
-      "vegas_implied": 6.16
+      "vegas_implied": null
     },
     {
       "name": "Mack Hollins",
@@ -2479,10 +2377,22 @@
       "sigma": 3.54,
       "sources": {
         "espn": 7.06,
-        "cbs": 6.35,
-        "vegas": 0.9
+        "cbs": 6.35
       },
-      "vegas_implied": 0.9
+      "vegas_implied": null
+    },
+    {
+      "name": "Pat Bryant",
+      "position": "WR",
+      "team": "DEN",
+      "consensus": 6.73,
+      "sigma": 3.72,
+      "sources": {
+        "sleeper": 7.01,
+        "espn": 5.47,
+        "cbs": 7.97
+      },
+      "vegas_implied": null
     },
     {
       "name": "Austin Ekeler",
@@ -2493,10 +2403,35 @@
       "sources": {
         "sleeper": 6.74,
         "espn": 8.08,
-        "cbs": 4.89,
-        "vegas": 1.56
+        "cbs": 4.89
       },
-      "vegas_implied": 1.56
+      "vegas_implied": null
+    },
+    {
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "team": "NO",
+      "consensus": 6.64,
+      "sigma": 3.48,
+      "sources": {
+        "sleeper": 6.45,
+        "espn": 6.39,
+        "cbs": 7.18
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Woody Marks",
+      "position": "RB",
+      "team": "HOU",
+      "consensus": 6.64,
+      "sigma": 3.1,
+      "sources": {
+        "sleeper": 6.81,
+        "espn": 6.12,
+        "cbs": 7.1
+      },
+      "vegas_implied": null
     },
     {
       "name": "Tre' Harris",
@@ -2512,32 +2447,30 @@
       "vegas_implied": null
     },
     {
-      "name": "Woody Marks",
-      "position": "RB",
-      "team": "HOU",
+      "name": "Courtland Sutton",
+      "position": "WR",
+      "team": "DEN",
       "consensus": 6.59,
-      "sigma": 3.06,
+      "sigma": 3.76,
       "sources": {
-        "sleeper": 6.81,
-        "espn": 6.12,
-        "cbs": 7.1,
-        "vegas": 6.48
+        "sleeper": 5.2,
+        "espn": 6.62,
+        "cbs": 8.28
       },
-      "vegas_implied": 6.48
+      "vegas_implied": null
     },
     {
-      "name": "Tank Dell",
+      "name": "Makai Lemon",
       "position": "WR",
-      "team": "HOU",
-      "consensus": 6.56,
-      "sigma": 3.55,
+      "team": "PHI",
+      "consensus": 6.49,
+      "sigma": 3.43,
       "sources": {
-        "sleeper": 6.35,
-        "espn": 6.1,
-        "cbs": 8.1,
-        "vegas": 6.1
+        "sleeper": 6.3,
+        "espn": 6.08,
+        "cbs": 7.25
       },
-      "vegas_implied": 6.1
+      "vegas_implied": null
     },
     {
       "name": "Kenny Gainwell",
@@ -2547,52 +2480,9 @@
       "sigma": 3.49,
       "sources": {
         "sleeper": 5.12,
-        "espn": 7.74,
-        "vegas": 1.43
+        "espn": 7.74
       },
-      "vegas_implied": 1.43
-    },
-    {
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "team": "SEA",
-      "consensus": 6.39,
-      "sigma": 3.46,
-      "sources": {
-        "sleeper": 6.15,
-        "espn": 6.85,
-        "cbs": 7.63,
-        "vegas": 5.38
-      },
-      "vegas_implied": 5.38
-    },
-    {
-      "name": "Devaughn Vele",
-      "position": "WR",
-      "team": "NO",
-      "consensus": 6.38,
-      "sigma": 3.37,
-      "sources": {
-        "sleeper": 6.45,
-        "espn": 6.39,
-        "cbs": 7.18,
-        "vegas": 5.79
-      },
-      "vegas_implied": 5.79
-    },
-    {
-      "name": "Pat Bryant",
-      "position": "WR",
-      "team": "DEN",
-      "consensus": 6.37,
-      "sigma": 3.53,
-      "sources": {
-        "sleeper": 7.01,
-        "espn": 5.47,
-        "cbs": 7.97,
-        "vegas": 5.52
-      },
-      "vegas_implied": 5.52
+      "vegas_implied": null
     },
     {
       "name": "Washington Commanders",
@@ -2602,10 +2492,9 @@
       "sigma": 4.5,
       "sources": {
         "sleeper": 7.88,
-        "espn": 4.71,
-        "vegas": 0.6
+        "espn": 4.71
       },
-      "vegas_implied": 0.6
+      "vegas_implied": null
     },
     {
       "name": "Kansas City Chiefs",
@@ -2615,10 +2504,9 @@
       "sigma": 4.39,
       "sources": {
         "sleeper": 7.71,
-        "espn": 4.82,
-        "vegas": 0.57
+        "espn": 4.82
       },
-      "vegas_implied": 0.57
+      "vegas_implied": null
     },
     {
       "name": "Simi Fehoko",
@@ -2655,10 +2543,9 @@
       "sources": {
         "sleeper": 6.4,
         "espn": 5.63,
-        "cbs": 6.63,
-        "vegas": 1.64
+        "cbs": 6.63
       },
-      "vegas_implied": 1.64
+      "vegas_implied": null
     },
     {
       "name": "Chris Godwin Jr.",
@@ -2669,10 +2556,9 @@
       "sources": {
         "sleeper": 6.41,
         "espn": 5.69,
-        "cbs": 6.53,
-        "vegas": 1.2
+        "cbs": 6.53
       },
-      "vegas_implied": 1.2
+      "vegas_implied": null
     },
     {
       "name": "Will Shipley",
@@ -2688,18 +2574,17 @@
       "vegas_implied": null
     },
     {
-      "name": "Courtland Sutton",
-      "position": "WR",
-      "team": "DEN",
+      "name": "Hunter Henry",
+      "position": "TE",
+      "team": "NE",
       "consensus": 6.12,
-      "sigma": 3.52,
+      "sigma": 3.38,
       "sources": {
-        "sleeper": 5.2,
-        "espn": 6.62,
-        "cbs": 8.28,
-        "vegas": 5.03
+        "sleeper": 6.27,
+        "espn": 5.75,
+        "cbs": 6.39
       },
-      "vegas_implied": 5.03
+      "vegas_implied": null
     },
     {
       "name": "DeMario Douglas",
@@ -2710,10 +2595,9 @@
       "sources": {
         "sleeper": 6.14,
         "espn": 6.31,
-        "cbs": 5.79,
-        "vegas": 1.03
+        "cbs": 5.79
       },
-      "vegas_implied": 1.03
+      "vegas_implied": null
     },
     {
       "name": "Arizona Cardinals",
@@ -2728,6 +2612,32 @@
       "vegas_implied": null
     },
     {
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "consensus": 6.04,
+      "sigma": 3.23,
+      "sources": {
+        "sleeper": 5.37,
+        "espn": 6.03,
+        "cbs": 6.88
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Germie Bernard",
+      "position": "WR",
+      "team": "PIT",
+      "consensus": 6.02,
+      "sigma": 3.21,
+      "sources": {
+        "sleeper": 5.76,
+        "espn": 5.58,
+        "cbs": 6.9
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Harrison Wallace III",
       "position": "WR",
       "team": "ARI",
@@ -2737,6 +2647,19 @@
         "sleeper": 4.35,
         "espn": 6.28,
         "cbs": 7.58
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Rashid Shaheed",
+      "position": "WR",
+      "team": "SEA",
+      "consensus": 5.9,
+      "sigma": 3.09,
+      "sources": {
+        "sleeper": 6.24,
+        "espn": 5.77,
+        "cbs": 5.65
       },
       "vegas_implied": null
     },
@@ -2773,38 +2696,9 @@
       "sources": {
         "sleeper": 5.13,
         "espn": 5.93,
-        "cbs": 6.7,
-        "vegas": 1.16
+        "cbs": 6.7
       },
-      "vegas_implied": 1.16
-    },
-    {
-      "name": "Dylan Sampson",
-      "position": "RB",
-      "team": "CLE",
-      "consensus": 5.86,
-      "sigma": 3.7,
-      "sources": {
-        "sleeper": 7.46,
-        "espn": 7.48,
-        "cbs": 7.18,
-        "vegas": 2.3
-      },
-      "vegas_implied": 2.3
-    },
-    {
-      "name": "Germie Bernard",
-      "position": "WR",
-      "team": "PIT",
-      "consensus": 5.79,
-      "sigma": 3.1,
-      "sources": {
-        "sleeper": 5.76,
-        "espn": 5.58,
-        "cbs": 6.9,
-        "vegas": 5.26
-      },
-      "vegas_implied": 5.26
+      "vegas_implied": null
     },
     {
       "name": "Cade Otton",
@@ -2815,38 +2709,22 @@
       "sources": {
         "sleeper": 5.1,
         "espn": 6.61,
-        "cbs": 5.47,
-        "vegas": 1.3
+        "cbs": 5.47
       },
-      "vegas_implied": 1.3
+      "vegas_implied": null
     },
     {
-      "name": "Marvin Harrison Jr.",
+      "name": "Kalif Raymond",
       "position": "WR",
-      "team": "HOU",
-      "consensus": 5.75,
-      "sigma": 3.09,
+      "team": "CHI",
+      "consensus": 5.73,
+      "sigma": 3.0,
       "sources": {
-        "sleeper": 5.37,
-        "espn": 6.03,
-        "cbs": 6.88,
-        "vegas": 5.07
+        "sleeper": 5.77,
+        "espn": 5.37,
+        "cbs": 6.13
       },
-      "vegas_implied": 5.07
-    },
-    {
-      "name": "Hunter Henry",
-      "position": "TE",
-      "team": "NE",
-      "consensus": 5.74,
-      "sigma": 3.23,
-      "sources": {
-        "sleeper": 6.27,
-        "espn": 5.75,
-        "cbs": 6.39,
-        "vegas": 4.85
-      },
-      "vegas_implied": 4.85
+      "vegas_implied": null
     },
     {
       "name": "Pittsburgh Steelers",
@@ -2856,10 +2734,9 @@
       "sigma": 3.55,
       "sources": {
         "sleeper": 5.55,
-        "espn": 5.88,
-        "vegas": 0.86
+        "espn": 5.88
       },
-      "vegas_implied": 0.86
+      "vegas_implied": null
     },
     {
       "name": "Detroit Lions",
@@ -2869,24 +2746,35 @@
       "sigma": 3.61,
       "sources": {
         "sleeper": 6.26,
-        "espn": 5.06,
-        "vegas": 0.86
+        "espn": 5.06
       },
-      "vegas_implied": 0.86
+      "vegas_implied": null
     },
     {
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "consensus": 5.61,
-      "sigma": 3.0,
+      "consensus": 5.66,
+      "sigma": 3.07,
       "sources": {
         "sleeper": 5.1,
         "espn": 6.62,
-        "cbs": 5.17,
-        "vegas": 5.5
+        "cbs": 5.17
       },
-      "vegas_implied": 5.5
+      "vegas_implied": null
+    },
+    {
+      "name": "Keon Coleman",
+      "position": "WR",
+      "team": "BUF",
+      "consensus": 5.59,
+      "sigma": 3.06,
+      "sources": {
+        "sleeper": 6.65,
+        "espn": 4.76,
+        "cbs": 5.29
+      },
+      "vegas_implied": null
     },
     {
       "name": "Kaelon Black",
@@ -2902,31 +2790,43 @@
       "vegas_implied": null
     },
     {
-      "name": "Rashid Shaheed",
+      "name": "Ryan Flournoy",
       "position": "WR",
-      "team": "SEA",
-      "consensus": 5.56,
-      "sigma": 2.96,
+      "team": "DAL",
+      "consensus": 5.52,
+      "sigma": 2.94,
       "sources": {
-        "sleeper": 6.24,
-        "espn": 5.77,
-        "cbs": 5.65,
-        "vegas": 4.77
+        "sleeper": 5.29,
+        "espn": 5.11,
+        "cbs": 6.32
       },
-      "vegas_implied": 4.77
+      "vegas_implied": null
     },
     {
-      "name": "Tyler Higbee",
+      "name": "Darren Waller",
       "position": "TE",
-      "team": "LAR",
-      "consensus": 5.5,
+      "team": "CAR",
+      "consensus": 5.52,
       "sigma": 3.09,
       "sources": {
-        "sleeper": 5.61,
-        "espn": 4.78,
-        "vegas": 6.0
+        "sleeper": 6.1,
+        "espn": 5.37,
+        "cbs": 4.99
       },
-      "vegas_implied": 6.0
+      "vegas_implied": null
+    },
+    {
+      "name": "Dalton Schultz",
+      "position": "TE",
+      "team": "HOU",
+      "consensus": 5.49,
+      "sigma": 3.1,
+      "sources": {
+        "sleeper": 6.18,
+        "espn": 5.39,
+        "cbs": 4.77
+      },
+      "vegas_implied": null
     },
     {
       "name": "Juwan Johnson",
@@ -2937,24 +2837,22 @@
       "sources": {
         "sleeper": 5.99,
         "espn": 3.77,
-        "cbs": 6.97,
-        "vegas": 0.91
+        "cbs": 6.97
       },
-      "vegas_implied": 0.91
+      "vegas_implied": null
     },
     {
-      "name": "Kalif Raymond",
-      "position": "WR",
-      "team": "CHI",
-      "consensus": 5.42,
-      "sigma": 2.89,
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "team": "PIT",
+      "consensus": 5.41,
+      "sigma": 3.03,
       "sources": {
-        "sleeper": 5.77,
-        "espn": 5.37,
-        "cbs": 6.13,
-        "vegas": 4.69
+        "sleeper": 6.0,
+        "espn": 4.83,
+        "cbs": 5.42
       },
-      "vegas_implied": 4.69
+      "vegas_implied": null
     },
     {
       "name": "Seattle Seahawks",
@@ -2964,10 +2862,9 @@
       "sigma": 3.44,
       "sources": {
         "sleeper": 5.97,
-        "espn": 4.8,
-        "vegas": 0.8
+        "espn": 4.8
       },
-      "vegas_implied": 0.8
+      "vegas_implied": null
     },
     {
       "name": "Ted Hurst III",
@@ -2978,10 +2875,9 @@
       "sources": {
         "sleeper": 4.95,
         "espn": 6.72,
-        "cbs": 4.14,
-        "vegas": 1.2
+        "cbs": 4.14
       },
-      "vegas_implied": 1.2
+      "vegas_implied": null
     },
     {
       "name": "Kimani Vidal",
@@ -3014,10 +2910,9 @@
       "sigma": 3.32,
       "sources": {
         "sleeper": 5.69,
-        "espn": 4.87,
-        "vegas": 0.6
+        "espn": 4.87
       },
-      "vegas_implied": 0.6
+      "vegas_implied": null
     },
     {
       "name": "Quentin Johnston",
@@ -3040,66 +2935,21 @@
       "sigma": 3.26,
       "sources": {
         "sleeper": 5.19,
-        "espn": 5.33,
-        "vegas": 0.55
+        "espn": 5.33
       },
-      "vegas_implied": 0.55
+      "vegas_implied": null
     },
     {
-      "name": "Dalton Schultz",
+      "name": "Tyler Higbee",
       "position": "TE",
-      "team": "HOU",
-      "consensus": 5.25,
-      "sigma": 2.97,
-      "sources": {
-        "sleeper": 6.18,
-        "espn": 5.39,
-        "cbs": 4.77,
-        "vegas": 4.67
-      },
-      "vegas_implied": 4.67
-    },
-    {
-      "name": "Ryan Flournoy",
-      "position": "WR",
-      "team": "DAL",
-      "consensus": 5.22,
-      "sigma": 2.82,
-      "sources": {
-        "sleeper": 5.29,
-        "espn": 5.11,
-        "cbs": 6.32,
-        "vegas": 4.52
-      },
-      "vegas_implied": 4.52
-    },
-    {
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "consensus": 5.22,
-      "sigma": 2.95,
-      "sources": {
-        "sleeper": 6.1,
-        "espn": 5.37,
-        "cbs": 4.99,
-        "vegas": 4.51
-      },
-      "vegas_implied": 4.51
-    },
-    {
-      "name": "Sam Roush",
-      "position": "TE",
-      "team": "CHI",
-      "consensus": 5.18,
-      "sigma": 2.91,
+      "team": "LAR",
+      "consensus": 5.2,
+      "sigma": 2.92,
       "sources": {
         "sleeper": 5.61,
-        "espn": 4.92,
-        "cbs": 4.37,
-        "vegas": 5.57
+        "espn": 4.78
       },
-      "vegas_implied": 5.57
+      "vegas_implied": null
     },
     {
       "name": "Romeo Doubs",
@@ -3109,10 +2959,22 @@
       "sigma": 3.17,
       "sources": {
         "sleeper": 6.22,
-        "cbs": 3.82,
-        "vegas": 0.88
+        "cbs": 3.82
       },
-      "vegas_implied": 0.88
+      "vegas_implied": null
+    },
+    {
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "team": "MIA",
+      "consensus": 5.13,
+      "sigma": 3.08,
+      "sources": {
+        "sleeper": 3.8,
+        "espn": 5.67,
+        "cbs": 6.13
+      },
+      "vegas_implied": null
     },
     {
       "name": "Tyrone Tracy Jr.",
@@ -3134,10 +2996,9 @@
       "sigma": 2.84,
       "sources": {
         "sleeper": 4.31,
-        "espn": 5.81,
-        "vegas": 0.96
+        "espn": 5.81
       },
-      "vegas_implied": 0.96
+      "vegas_implied": null
     },
     {
       "name": "Jalen McMillan",
@@ -3146,52 +3007,35 @@
       "consensus": 5.04,
       "sigma": 2.62,
       "sources": {
-        "cbs": 5.04,
-        "vegas": 0.86
+        "cbs": 5.04
       },
-      "vegas_implied": 0.86
+      "vegas_implied": null
     },
     {
-      "name": "Keon Coleman",
-      "position": "WR",
-      "team": "BUF",
-      "consensus": 5.0,
-      "sigma": 2.89,
-      "sources": {
-        "sleeper": 6.65,
-        "espn": 4.76,
-        "cbs": 5.29,
-        "vegas": 3.62
-      },
-      "vegas_implied": 3.62
-    },
-    {
-      "name": "Pat Freiermuth",
+      "name": "Sam Roush",
       "position": "TE",
-      "team": "PIT",
-      "consensus": 5.0,
-      "sigma": 2.87,
+      "team": "CHI",
+      "consensus": 5.01,
+      "sigma": 2.83,
       "sources": {
-        "sleeper": 6.0,
-        "espn": 4.83,
-        "cbs": 5.42,
-        "vegas": 4.03
+        "sleeper": 5.61,
+        "espn": 4.92,
+        "cbs": 4.37
       },
-      "vegas_implied": 4.03
+      "vegas_implied": null
     },
     {
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "consensus": 4.95,
-      "sigma": 2.63,
+      "consensus": 4.97,
+      "sigma": 2.67,
       "sources": {
         "sleeper": 4.21,
         "espn": 5.44,
-        "cbs": 5.31,
-        "vegas": 4.92
+        "cbs": 5.31
       },
-      "vegas_implied": 4.92
+      "vegas_implied": null
     },
     {
       "name": "New Orleans Saints",
@@ -3201,24 +3045,61 @@
       "sigma": 3.1,
       "sources": {
         "sleeper": 5.25,
-        "espn": 4.66,
-        "vegas": 0.63
+        "espn": 4.66
       },
-      "vegas_implied": 0.63
+      "vegas_implied": null
     },
     {
-      "name": "Greg Dulcich",
-      "position": "TE",
-      "team": "MIA",
-      "consensus": 4.84,
-      "sigma": 2.89,
+      "name": "Michael Pittman Jr.",
+      "position": "WR",
+      "team": "PIT",
+      "consensus": 4.86,
+      "sigma": 2.54,
       "sources": {
-        "sleeper": 3.8,
-        "espn": 5.67,
-        "cbs": 6.13,
-        "vegas": 4.14
+        "sleeper": 5.04,
+        "espn": 4.53,
+        "cbs": 5.03
       },
-      "vegas_implied": 4.14
+      "vegas_implied": null
+    },
+    {
+      "name": "Evan Engram",
+      "position": "TE",
+      "team": "DEN",
+      "consensus": 4.84,
+      "sigma": 2.75,
+      "sources": {
+        "sleeper": 4.64,
+        "espn": 4.41,
+        "cbs": 5.65
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Ty Johnson",
+      "position": "RB",
+      "team": "BUF",
+      "consensus": 4.83,
+      "sigma": 2.25,
+      "sources": {
+        "sleeper": 4.55,
+        "espn": 4.75,
+        "cbs": 5.28
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Eli Raridon",
+      "position": "TE",
+      "team": "NE",
+      "consensus": 4.82,
+      "sigma": 2.81,
+      "sources": {
+        "sleeper": 4.32,
+        "espn": 5.84,
+        "cbs": 4.17
+      },
+      "vegas_implied": null
     },
     {
       "name": "Jerry Jeudy",
@@ -3229,10 +3110,9 @@
       "sources": {
         "sleeper": 5.59,
         "espn": 3.91,
-        "cbs": 4.89,
-        "vegas": 1.22
+        "cbs": 4.89
       },
-      "vegas_implied": 1.22
+      "vegas_implied": null
     },
     {
       "name": "Nick Chubb",
@@ -3283,20 +3163,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Eli Raridon",
-      "position": "TE",
-      "team": "NE",
-      "consensus": 4.69,
-      "sigma": 2.69,
-      "sources": {
-        "sleeper": 4.32,
-        "espn": 5.84,
-        "cbs": 4.17,
-        "vegas": 4.37
-      },
-      "vegas_implied": 4.37
-    },
-    {
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "team": "JAX",
@@ -3305,24 +3171,22 @@
       "sources": {
         "sleeper": 4.06,
         "espn": 6.63,
-        "cbs": 3.06,
-        "vegas": 1.4
+        "cbs": 3.06
       },
-      "vegas_implied": 1.4
+      "vegas_implied": null
     },
     {
-      "name": "Colby Parkinson",
-      "position": "TE",
-      "team": "LAR",
+      "name": "Xavier Worthy",
+      "position": "WR",
+      "team": "KC",
       "consensus": 4.68,
-      "sigma": 2.68,
+      "sigma": 2.44,
       "sources": {
-        "sleeper": 3.66,
-        "espn": 5.44,
-        "cbs": 4.72,
-        "vegas": 4.88
+        "sleeper": 4.49,
+        "espn": 4.89,
+        "cbs": 4.66
       },
-      "vegas_implied": 4.88
+      "vegas_implied": null
     },
     {
       "name": "Los Angeles Chargers",
@@ -3332,10 +3196,35 @@
       "sigma": 2.88,
       "sources": {
         "sleeper": 4.86,
-        "espn": 4.36,
-        "vegas": 0.86
+        "espn": 4.36
       },
-      "vegas_implied": 0.86
+      "vegas_implied": null
+    },
+    {
+      "name": "CJ Daniels",
+      "position": "WR",
+      "team": "LAR",
+      "consensus": 4.61,
+      "sigma": 2.57,
+      "sources": {
+        "sleeper": 4.75,
+        "espn": 5.33,
+        "cbs": 3.53
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "team": "LAR",
+      "consensus": 4.6,
+      "sigma": 2.68,
+      "sources": {
+        "sleeper": 3.66,
+        "espn": 5.44,
+        "cbs": 4.72
+      },
+      "vegas_implied": null
     },
     {
       "name": "Rachaad White",
@@ -3346,10 +3235,9 @@
       "sources": {
         "sleeper": 4.85,
         "espn": 4.2,
-        "cbs": 4.66,
-        "vegas": 1.13
+        "cbs": 4.66
       },
-      "vegas_implied": 1.13
+      "vegas_implied": null
     },
     {
       "name": "Cleveland Browns",
@@ -3359,10 +3247,9 @@
       "sigma": 2.86,
       "sources": {
         "sleeper": 4.86,
-        "espn": 4.25,
-        "vegas": 0.75
+        "espn": 4.25
       },
-      "vegas_implied": 0.75
+      "vegas_implied": null
     },
     {
       "name": "Tyler Lockett",
@@ -3383,10 +3270,9 @@
       "sigma": 2.86,
       "sources": {
         "sleeper": 4.89,
-        "espn": 4.19,
-        "vegas": 0.6
+        "espn": 4.19
       },
-      "vegas_implied": 0.6
+      "vegas_implied": null
     },
     {
       "name": "Chicago Bears",
@@ -3396,38 +3282,9 @@
       "sigma": 3.11,
       "sources": {
         "sleeper": 5.47,
-        "espn": 3.53,
-        "vegas": 0.6
+        "espn": 3.53
       },
-      "vegas_implied": 0.6
-    },
-    {
-      "name": "Xavier Worthy",
-      "position": "WR",
-      "team": "KC",
-      "consensus": 4.5,
-      "sigma": 2.36,
-      "sources": {
-        "sleeper": 4.49,
-        "espn": 4.89,
-        "cbs": 4.66,
-        "vegas": 4.07
-      },
-      "vegas_implied": 4.07
-    },
-    {
-      "name": "Evan Engram",
-      "position": "TE",
-      "team": "DEN",
-      "consensus": 4.47,
-      "sigma": 2.6,
-      "sources": {
-        "sleeper": 4.64,
-        "espn": 4.41,
-        "cbs": 5.65,
-        "vegas": 3.58
-      },
-      "vegas_implied": 3.58
+      "vegas_implied": null
     },
     {
       "name": "Darnell Washington",
@@ -3438,38 +3295,9 @@
       "sources": {
         "sleeper": 4.04,
         "espn": 4.25,
-        "cbs": 5.21,
-        "vegas": 0.93
+        "cbs": 5.21
       },
-      "vegas_implied": 0.93
-    },
-    {
-      "name": "Michael Pittman Jr.",
-      "position": "WR",
-      "team": "PIT",
-      "consensus": 4.44,
-      "sigma": 2.42,
-      "sources": {
-        "sleeper": 5.04,
-        "espn": 4.53,
-        "cbs": 5.03,
-        "vegas": 3.47
-      },
-      "vegas_implied": 3.47
-    },
-    {
-      "name": "Ty Johnson",
-      "position": "RB",
-      "team": "BUF",
-      "consensus": 4.44,
-      "sigma": 2.17,
-      "sources": {
-        "sleeper": 4.55,
-        "espn": 4.75,
-        "cbs": 5.28,
-        "vegas": 3.52
-      },
-      "vegas_implied": 3.52
+      "vegas_implied": null
     },
     {
       "name": "Kyle Williams",
@@ -3484,6 +3312,19 @@
       "vegas_implied": null
     },
     {
+      "name": "Corey Kiner",
+      "position": "RB",
+      "team": "NE",
+      "consensus": 4.35,
+      "sigma": 2.03,
+      "sources": {
+        "sleeper": 4.71,
+        "espn": 4.02,
+        "cbs": 4.33
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Savion Williams",
       "position": "WR",
       "team": "GB",
@@ -3492,10 +3333,9 @@
       "sources": {
         "sleeper": 3.47,
         "espn": 5.2,
-        "cbs": 4.39,
-        "vegas": 1.16
+        "cbs": 4.39
       },
-      "vegas_implied": 1.16
+      "vegas_implied": null
     },
     {
       "name": "Audric Estime",
@@ -3506,24 +3346,22 @@
       "sources": {
         "sleeper": 3.46,
         "espn": 4.19,
-        "cbs": 5.49,
-        "vegas": 1.08
+        "cbs": 5.49
       },
-      "vegas_implied": 1.08
+      "vegas_implied": null
     },
     {
       "name": "Gunnar Helm",
       "position": "TE",
       "team": "TEN",
-      "consensus": 4.24,
-      "sigma": 2.35,
+      "consensus": 4.17,
+      "sigma": 2.31,
       "sources": {
         "sleeper": 4.06,
         "espn": 4.01,
-        "cbs": 4.51,
-        "vegas": 4.4
+        "cbs": 4.51
       },
-      "vegas_implied": 4.4
+      "vegas_implied": null
     },
     {
       "name": "New England Patriots",
@@ -3533,10 +3371,9 @@
       "sigma": 2.57,
       "sources": {
         "sleeper": 4.46,
-        "espn": 3.62,
-        "vegas": 0.6
+        "espn": 3.62
       },
-      "vegas_implied": 0.6
+      "vegas_implied": null
     },
     {
       "name": "Sione Vaki",
@@ -3547,24 +3384,9 @@
       "sources": {
         "sleeper": 3.89,
         "espn": 4.89,
-        "cbs": 3.08,
-        "vegas": 1.13
+        "cbs": 3.08
       },
-      "vegas_implied": 1.13
-    },
-    {
-      "name": "Corey Kiner",
-      "position": "RB",
-      "team": "NE",
-      "consensus": 4.0,
-      "sigma": 1.95,
-      "sources": {
-        "sleeper": 4.71,
-        "espn": 4.02,
-        "cbs": 4.33,
-        "vegas": 3.17
-      },
-      "vegas_implied": 3.17
+      "vegas_implied": null
     },
     {
       "name": "Kayshon Boutte",
@@ -3574,10 +3396,9 @@
       "sigma": 2.38,
       "sources": {
         "espn": 3.27,
-        "cbs": 4.91,
-        "vegas": 0.65
+        "cbs": 4.91
       },
-      "vegas_implied": 0.65
+      "vegas_implied": null
     },
     {
       "name": "Miami Dolphins",
@@ -3587,10 +3408,9 @@
       "sigma": 2.57,
       "sources": {
         "sleeper": 3.49,
-        "espn": 4.49,
-        "vegas": 0.5
+        "espn": 4.49
       },
-      "vegas_implied": 0.5
+      "vegas_implied": null
     },
     {
       "name": "Andrei Iosivas",
@@ -3601,10 +3421,9 @@
       "sources": {
         "sleeper": 3.64,
         "espn": 3.66,
-        "cbs": 4.82,
-        "vegas": 1.31
+        "cbs": 4.82
       },
-      "vegas_implied": 1.31
+      "vegas_implied": null
     },
     {
       "name": "Jonathon Brooks",
@@ -3615,24 +3434,9 @@
       "sources": {
         "sleeper": 4.45,
         "espn": 3.3,
-        "cbs": 4.28,
-        "vegas": 0.82
+        "cbs": 4.28
       },
-      "vegas_implied": 0.82
-    },
-    {
-      "name": "CJ Daniels",
-      "position": "WR",
-      "team": "LAR",
-      "consensus": 3.99,
-      "sigma": 2.42,
-      "sources": {
-        "sleeper": 4.75,
-        "espn": 5.33,
-        "cbs": 3.53,
-        "vegas": 2.54
-      },
-      "vegas_implied": 2.54
+      "vegas_implied": null
     },
     {
       "name": "Devin Singletary",
@@ -3661,6 +3465,19 @@
       "vegas_implied": null
     },
     {
+      "name": "Chris Bell",
+      "position": "WR",
+      "team": "MIA",
+      "consensus": 3.96,
+      "sigma": 2.13,
+      "sources": {
+        "sleeper": 3.41,
+        "espn": 4.52,
+        "cbs": 3.95
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Roman Wilson",
       "position": "WR",
       "team": "PIT",
@@ -3669,24 +3486,9 @@
       "sources": {
         "sleeper": 1.26,
         "espn": 5.33,
-        "cbs": 5.6,
-        "vegas": 0.4
+        "cbs": 5.6
       },
-      "vegas_implied": 0.4
-    },
-    {
-      "name": "Chris Bell",
-      "position": "WR",
-      "team": "MIA",
-      "consensus": 3.89,
-      "sigma": 2.08,
-      "sources": {
-        "sleeper": 3.41,
-        "espn": 4.52,
-        "cbs": 3.95,
-        "vegas": 3.73
-      },
-      "vegas_implied": 3.73
+      "vegas_implied": null
     },
     {
       "name": "New York Giants",
@@ -3708,10 +3510,9 @@
       "sigma": 2.73,
       "sources": {
         "sleeper": 2.93,
-        "espn": 4.79,
-        "vegas": 0.75
+        "espn": 4.79
       },
-      "vegas_implied": 0.75
+      "vegas_implied": null
     },
     {
       "name": "Tennessee Titans",
@@ -3721,10 +3522,9 @@
       "sigma": 2.81,
       "sources": {
         "sleeper": 4.9,
-        "espn": 2.78,
-        "vegas": 0.8
+        "espn": 2.78
       },
-      "vegas_implied": 0.8
+      "vegas_implied": null
     },
     {
       "name": "Reggie Virgil",
@@ -3747,10 +3547,9 @@
       "sources": {
         "sleeper": 2.58,
         "espn": 5.42,
-        "cbs": 3.34,
-        "vegas": 0.43
+        "cbs": 3.34
       },
-      "vegas_implied": 0.43
+      "vegas_implied": null
     },
     {
       "name": "J.K. Dobbins",
@@ -3761,10 +3560,9 @@
       "sources": {
         "sleeper": 4.81,
         "espn": 2.33,
-        "cbs": 4.33,
-        "vegas": 1.01
+        "cbs": 4.33
       },
-      "vegas_implied": 1.01
+      "vegas_implied": null
     },
     {
       "name": "Calvin Ridley",
@@ -3774,10 +3572,9 @@
       "sigma": 2.12,
       "sources": {
         "sleeper": 3.15,
-        "espn": 4.34,
-        "vegas": 0.62
+        "espn": 4.34
       },
-      "vegas_implied": 0.62
+      "vegas_implied": null
     },
     {
       "name": "Travis Hunter",
@@ -3787,10 +3584,9 @@
       "sigma": 1.95,
       "sources": {
         "sleeper": 3.56,
-        "espn": 3.88,
-        "vegas": 0.91
+        "espn": 3.88
       },
-      "vegas_implied": 0.91
+      "vegas_implied": null
     },
     {
       "name": "Isaac TeSlaa",
@@ -3801,10 +3597,35 @@
       "sources": {
         "sleeper": 2.94,
         "espn": 4.44,
-        "cbs": 3.71,
-        "vegas": 1.25
+        "cbs": 3.71
       },
-      "vegas_implied": 1.25
+      "vegas_implied": null
+    },
+    {
+      "name": "Tutu Atwell",
+      "position": "WR",
+      "team": "LAR",
+      "consensus": 3.66,
+      "sigma": 2.09,
+      "sources": {
+        "sleeper": 4.17,
+        "espn": 2.71,
+        "cbs": 4.23
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Xavier Smith",
+      "position": "WR",
+      "team": "LAR",
+      "consensus": 3.65,
+      "sigma": 2.43,
+      "sources": {
+        "sleeper": 5.31,
+        "espn": 2.33,
+        "cbs": 3.21
+      },
+      "vegas_implied": null
     },
     {
       "name": "Tez Johnson",
@@ -3815,37 +3636,22 @@
       "sources": {
         "sleeper": 2.37,
         "espn": 4.46,
-        "cbs": 3.97,
-        "vegas": 0.8
+        "cbs": 3.97
       },
-      "vegas_implied": 0.8
+      "vegas_implied": null
     },
     {
       "name": "Tommy Tremble",
       "position": "TE",
       "team": "CAR",
-      "consensus": 3.53,
+      "consensus": 3.54,
       "sigma": 1.95,
       "sources": {
         "sleeper": 3.53,
         "espn": 3.71,
-        "cbs": 3.33,
-        "vegas": 3.52
+        "cbs": 3.33
       },
-      "vegas_implied": 3.52
-    },
-    {
-      "name": "Tai Felton",
-      "position": "WR",
-      "team": "MIN",
-      "consensus": 3.51,
-      "sigma": 2.06,
-      "sources": {
-        "sleeper": 2.91,
-        "espn": 2.88,
-        "vegas": 4.53
-      },
-      "vegas_implied": 4.53
+      "vegas_implied": null
     },
     {
       "name": "Alvin Kamara",
@@ -3856,24 +3662,22 @@
       "sources": {
         "sleeper": 3.4,
         "espn": 3.2,
-        "cbs": 3.94,
-        "vegas": 1.05
+        "cbs": 3.94
       },
-      "vegas_implied": 1.05
+      "vegas_implied": null
     },
     {
       "name": "Darnell Mooney",
       "position": "WR",
       "team": "NYG",
-      "consensus": 3.4,
-      "sigma": 2.13,
+      "consensus": 3.44,
+      "sigma": 2.3,
       "sources": {
         "sleeper": 1.83,
         "espn": 4.6,
-        "cbs": 3.98,
-        "vegas": 3.32
+        "cbs": 3.98
       },
-      "vegas_implied": 3.32
+      "vegas_implied": null
     },
     {
       "name": "Efton Chism III",
@@ -3883,10 +3687,9 @@
       "sigma": 2.39,
       "sources": {
         "sleeper": 4.52,
-        "espn": 2.24,
-        "vegas": 0.52
+        "espn": 2.24
       },
-      "vegas_implied": 0.52
+      "vegas_implied": null
     },
     {
       "name": "David Njoku",
@@ -3915,20 +3718,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Xavier Smith",
-      "position": "WR",
-      "team": "LAR",
-      "consensus": 3.21,
-      "sigma": 2.2,
-      "sources": {
-        "sleeper": 5.31,
-        "espn": 2.33,
-        "cbs": 3.21,
-        "vegas": 2.18
-      },
-      "vegas_implied": 2.18
-    },
-    {
       "name": "DeAndre Hopkins",
       "position": "WR",
       "team": "",
@@ -3940,20 +3729,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Tutu Atwell",
-      "position": "WR",
-      "team": "LAR",
-      "consensus": 3.08,
-      "sigma": 2.01,
-      "sources": {
-        "sleeper": 4.17,
-        "espn": 2.71,
-        "cbs": 4.23,
-        "vegas": 1.72
-      },
-      "vegas_implied": 1.72
-    },
-    {
       "name": "Nate Boerkircher",
       "position": "TE",
       "team": "JAX",
@@ -3962,10 +3737,9 @@
       "sources": {
         "sleeper": 3.38,
         "espn": 2.96,
-        "cbs": 2.82,
-        "vegas": 1.35
+        "cbs": 2.82
       },
-      "vegas_implied": 1.35
+      "vegas_implied": null
     },
     {
       "name": "Marvin Mims Jr.",
@@ -3976,10 +3750,9 @@
       "sources": {
         "sleeper": 3.81,
         "espn": 2.34,
-        "cbs": 2.96,
-        "vegas": 0.69
+        "cbs": 2.96
       },
-      "vegas_implied": 0.69
+      "vegas_implied": null
     },
     {
       "name": "Noah Fant",
@@ -3990,10 +3763,9 @@
       "sources": {
         "sleeper": 2.85,
         "espn": 2.24,
-        "cbs": 4.18,
-        "vegas": 0.96
+        "cbs": 4.18
       },
-      "vegas_implied": 0.96
+      "vegas_implied": null
     },
     {
       "name": "Kaleb Johnson",
@@ -4004,10 +3776,21 @@
       "sources": {
         "sleeper": 1.74,
         "espn": 2.99,
-        "cbs": 4.43,
-        "vegas": 1.13
+        "cbs": 4.43
       },
-      "vegas_implied": 1.13
+      "vegas_implied": null
+    },
+    {
+      "name": "Tai Felton",
+      "position": "WR",
+      "team": "MIN",
+      "consensus": 2.89,
+      "sigma": 1.5,
+      "sources": {
+        "sleeper": 2.91,
+        "espn": 2.88
+      },
+      "vegas_implied": null
     },
     {
       "name": "Charlie Kolar",
@@ -4023,6 +3806,19 @@
       "vegas_implied": null
     },
     {
+      "name": "Noah Gray",
+      "position": "TE",
+      "team": "KC",
+      "consensus": 2.82,
+      "sigma": 1.66,
+      "sources": {
+        "sleeper": 2.91,
+        "espn": 3.3,
+        "cbs": 2.11
+      },
+      "vegas_implied": null
+    },
+    {
       "name": "Zavion Thomas",
       "position": "WR",
       "team": "CHI",
@@ -4030,37 +3826,35 @@
       "sigma": 1.5,
       "sources": {
         "sleeper": 2.58,
-        "espn": 3.04,
-        "vegas": 0.55
+        "espn": 3.04
       },
-      "vegas_implied": 0.55
+      "vegas_implied": null
     },
     {
-      "name": "Myles Price",
-      "position": "WR",
-      "team": "MIN",
-      "consensus": 2.79,
-      "sigma": 1.75,
-      "sources": {
-        "sleeper": 1.86,
-        "espn": 2.51,
-        "vegas": 3.79
-      },
-      "vegas_implied": 3.79
-    },
-    {
-      "name": "Noah Gray",
+      "name": "Mitchell Evans",
       "position": "TE",
-      "team": "KC",
+      "team": "CAR",
       "consensus": 2.79,
-      "sigma": 1.61,
+      "sigma": 1.68,
       "sources": {
-        "sleeper": 2.91,
-        "espn": 3.3,
-        "cbs": 2.11,
-        "vegas": 2.71
+        "sleeper": 2.74,
+        "espn": 3.42,
+        "cbs": 2.06
       },
-      "vegas_implied": 2.71
+      "vegas_implied": null
+    },
+    {
+      "name": "Dawson Knox",
+      "position": "TE",
+      "team": "BUF",
+      "consensus": 2.74,
+      "sigma": 1.55,
+      "sources": {
+        "sleeper": 2.66,
+        "espn": 3.12,
+        "cbs": 2.36
+      },
+      "vegas_implied": null
     },
     {
       "name": "Zay Jones",
@@ -4083,10 +3877,9 @@
       "sources": {
         "sleeper": 3.08,
         "espn": 1.87,
-        "cbs": 3.3,
-        "vegas": 0.63
+        "cbs": 3.3
       },
-      "vegas_implied": 0.63
+      "vegas_implied": null
     },
     {
       "name": "Atlanta Falcons",
@@ -4096,10 +3889,9 @@
       "sigma": 1.69,
       "sources": {
         "sleeper": 2.87,
-        "espn": 2.53,
-        "vegas": 0.92
+        "espn": 2.53
       },
-      "vegas_implied": 0.92
+      "vegas_implied": null
     },
     {
       "name": "Parker Washington",
@@ -4114,34 +3906,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Dawson Knox",
-      "position": "TE",
-      "team": "BUF",
-      "consensus": 2.68,
-      "sigma": 1.51,
-      "sources": {
-        "sleeper": 2.66,
-        "espn": 3.12,
-        "cbs": 2.36,
-        "vegas": 2.55
-      },
-      "vegas_implied": 2.55
-    },
-    {
-      "name": "Mitchell Evans",
-      "position": "TE",
-      "team": "CAR",
-      "consensus": 2.68,
-      "sigma": 1.58,
-      "sources": {
-        "sleeper": 2.74,
-        "espn": 3.42,
-        "cbs": 2.06,
-        "vegas": 2.42
-      },
-      "vegas_implied": 2.42
-    },
-    {
       "name": "Tory Horton",
       "position": "WR",
       "team": "SEA",
@@ -4150,10 +3914,9 @@
       "sources": {
         "sleeper": 2.52,
         "espn": 2.2,
-        "cbs": 3.35,
-        "vegas": 1.0
+        "cbs": 3.35
       },
-      "vegas_implied": 1.0
+      "vegas_implied": null
     },
     {
       "name": "KaVontae Turpin",
@@ -4164,10 +3927,9 @@
       "sources": {
         "sleeper": 2.04,
         "espn": 2.5,
-        "cbs": 3.61,
-        "vegas": 0.73
+        "cbs": 3.61
       },
-      "vegas_implied": 0.73
+      "vegas_implied": null
     },
     {
       "name": "Chris Brooks",
@@ -4177,10 +3939,9 @@
       "sigma": 1.22,
       "sources": {
         "sleeper": 2.7,
-        "espn": 2.57,
-        "vegas": 0.77
+        "espn": 2.57
       },
-      "vegas_implied": 0.77
+      "vegas_implied": null
     },
     {
       "name": "Olamide Zaccheaus",
@@ -4191,10 +3952,9 @@
       "sources": {
         "sleeper": 2.61,
         "espn": 2.4,
-        "cbs": 2.88,
-        "vegas": 1.02
+        "cbs": 2.88
       },
-      "vegas_implied": 1.02
+      "vegas_implied": null
     },
     {
       "name": "Evan Hull",
@@ -4209,20 +3969,6 @@
       "vegas_implied": null
     },
     {
-      "name": "Cyrus Allen",
-      "position": "WR",
-      "team": "KC",
-      "consensus": 2.61,
-      "sigma": 1.4,
-      "sources": {
-        "sleeper": 2.19,
-        "espn": 2.55,
-        "cbs": 3.02,
-        "vegas": 2.75
-      },
-      "vegas_implied": 2.75
-    },
-    {
       "name": "Jack Endries",
       "position": "TE",
       "team": "CIN",
@@ -4231,10 +3977,22 @@
       "sources": {
         "sleeper": 1.15,
         "espn": 3.58,
-        "cbs": 3.07,
-        "vegas": 0.8
+        "cbs": 3.07
       },
-      "vegas_implied": 0.8
+      "vegas_implied": null
+    },
+    {
+      "name": "Cyrus Allen",
+      "position": "WR",
+      "team": "KC",
+      "consensus": 2.55,
+      "sigma": 1.39,
+      "sources": {
+        "sleeper": 2.19,
+        "espn": 2.55,
+        "cbs": 3.02
+      },
+      "vegas_implied": null
     },
     {
       "name": "John Metchie III",
@@ -4245,24 +4003,46 @@
       "sources": {
         "sleeper": 1.46,
         "espn": 2.91,
-        "cbs": 3.37,
-        "vegas": 0.43
+        "cbs": 3.37
       },
-      "vegas_implied": 0.43
+      "vegas_implied": null
     },
     {
       "name": "Stephen Carlson",
       "position": "TE",
       "team": "CHI",
-      "consensus": 2.52,
-      "sigma": 1.42,
+      "consensus": 2.5,
+      "sigma": 1.41,
       "sources": {
         "sleeper": 2.13,
         "espn": 2.77,
-        "cbs": 2.62,
-        "vegas": 2.58
+        "cbs": 2.62
       },
-      "vegas_implied": 2.58
+      "vegas_implied": null
+    },
+    {
+      "name": "Jashaun Corbin",
+      "position": "RB",
+      "team": "DAL",
+      "consensus": 2.48,
+      "sigma": 1.58,
+      "sources": {
+        "sleeper": 1.7,
+        "espn": 3.25
+      },
+      "vegas_implied": null
+    },
+    {
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "team": "PHI",
+      "consensus": 2.48,
+      "sigma": 1.14,
+      "sources": {
+        "sleeper": 2.47,
+        "cbs": 2.5
+      },
+      "vegas_implied": null
     }
   ]
 }
