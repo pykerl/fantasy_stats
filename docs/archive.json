@@ -39,6 +39,16 @@
     "top_team": "Deck s Destroyers",
     "week": 13
   },
+  "14": {
+    "generated_at": "2026-12-16T06:23:01+00:00",
+    "is_demo": false,
+    "league": "Philly_VZW",
+    "matchups": 8,
+    "season": 2026,
+    "top_points": 99.8,
+    "top_team": "Man Coverage Brandon",
+    "week": 14
+  },
   "2": {
     "generated_at": "2026-09-22T17:33:35+00:00",
     "is_demo": false,
